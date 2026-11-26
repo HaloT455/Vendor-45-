@@ -1,0 +1,540 @@
+{
+  "reference_dtb_sha256": "078769b216aaa973f9f6aa2d7ae08d8d62461083834f6c1fb230a2f9b177d40e",
+  "ego_dtb_sha256": "2b13ccd59aa01caa43f1dad94d647649f511a37463cdd356d745ddc939d026e3",
+  "reference_properties": 8152,
+  "ego_properties": 8153,
+  "phandle_renumbering_properties": 1245,
+  "semantic_changes": [
+    {
+      "node": "/cpufreq/domain@0",
+      "property": "max-freq",
+      "reference": "001b5fd0",
+      "ego": "001e8c50"
+    },
+    {
+      "node": "/cpufreq/domain@1",
+      "property": "max-freq",
+      "reference": "002746b0",
+      "ego": "00294280"
+    },
+    {
+      "node": "/cpus/cpu@0",
+      "property": "sched-energy-costs",
+      "reference": null,
+      "ego": "0000002100000022"
+    },
+    {
+      "node": "/cpus/cpu@1",
+      "property": "sched-energy-costs",
+      "reference": null,
+      "ego": "0000002100000022"
+    },
+    {
+      "node": "/cpus/cpu@100",
+      "property": "sched-energy-costs",
+      "reference": null,
+      "ego": "0000001e0000001f"
+    },
+    {
+      "node": "/cpus/cpu@101",
+      "property": "sched-energy-costs",
+      "reference": null,
+      "ego": "0000001e0000001f"
+    },
+    {
+      "node": "/cpus/cpu@102",
+      "property": "sched-energy-costs",
+      "reference": null,
+      "ego": "0000001e0000001f"
+    },
+    {
+      "node": "/cpus/cpu@103",
+      "property": "sched-energy-costs",
+      "reference": null,
+      "ego": "0000001e0000001f"
+    },
+    {
+      "node": "/cpus/cpu@2",
+      "property": "sched-energy-costs",
+      "reference": null,
+      "ego": "0000002100000022"
+    },
+    {
+      "node": "/cpus/cpu@3",
+      "property": "sched-energy-costs",
+      "reference": null,
+      "ego": "0000002100000022"
+    },
+    {
+      "node": "/cpus/energy-costs/cluster-core0",
+      "property": "busy-cost-data",
+      "reference": null,
+      "ego": "00000148000000230000017c00000026000001aa00000027000001d80000002b000002060000002d0000022f000000320000028b0000003e000002f20000004e00000320000000570000035a000000650000037600000072000003bb0000009500000400000000ae"
+    },
+    {
+      "node": "/cpus/energy-costs/cluster-core0",
+      "property": "idle-cost-data",
+      "reference": null,
+      "ego": "000000320000003200000000"
+    },
+    {
+      "node": "/cpus/energy-costs/cluster-core0",
+      "property": "linux,phandle",
+      "reference": null,
+      "ego": "00000022"
+    },
+    {
+      "node": "/cpus/energy-costs/cluster-core0",
+      "property": "phandle",
+      "reference": null,
+      "ego": "00000022"
+    },
+    {
+      "node": "/cpus/energy-costs/cluster-core1",
+      "property": "busy-cost-data",
+      "reference": null,
+      "ego": "00000053000000120000006c0000001500000081000000170000009700000018000000ab0000001d000000be0000001f000000e10000002300000107000000290000013100000031"
+    },
+    {
+      "node": "/cpus/energy-costs/cluster-core1",
+      "property": "idle-cost-data",
+      "reference": null,
+      "ego": "000000070000000700000000"
+    },
+    {
+      "node": "/cpus/energy-costs/cluster-core1",
+      "property": "linux,phandle",
+      "reference": null,
+      "ego": "0000001f"
+    },
+    {
+      "node": "/cpus/energy-costs/cluster-core1",
+      "property": "phandle",
+      "reference": null,
+      "ego": "0000001f"
+    },
+    {
+      "node": "/cpus/energy-costs/core-core0",
+      "property": "busy-cost-data",
+      "reference": null,
+      "ego": "00000148000000980000017c000000ac000001aa000000c0000001d8000000d800000206000000f00000022f000001150000028b00000179000002f20000021f00000320000002700000035a000002fd0000037600000349000003bb0000047c00000400000005bd"
+    },
+    {
+      "node": "/cpus/energy-costs/core-core0",
+      "property": "frequency-data",
+      "reference": null,
+      "ego": "000b4e88000d1790000eadd0001044100011da5000133dc800166a480019fc58001b9298001d8e68001e8c500020edb000234f10"
+    },
+    {
+      "node": "/cpus/energy-costs/core-core0",
+      "property": "idle-cost-data",
+      "reference": null,
+      "ego": "0000000a0000000000000000"
+    },
+    {
+      "node": "/cpus/energy-costs/core-core0",
+      "property": "linux,phandle",
+      "reference": null,
+      "ego": "00000021"
+    },
+    {
+      "node": "/cpus/energy-costs/core-core0",
+      "property": "oc-frequency-data",
+      "reference": null,
+      "ego": "00261600002746b00028776000294280"
+    },
+    {
+      "node": "/cpus/energy-costs/core-core0",
+      "property": "phandle",
+      "reference": null,
+      "ego": "00000021"
+    },
+    {
+      "node": "/cpus/energy-costs/core-core1",
+      "property": "busy-cost-data",
+      "reference": null,
+      "ego": "000000530000001a0000006c000000210000008100000023000000970000002b000000ab00000035000000be00000040000000e10000004f0000010700000066000001310000008b"
+    },
+    {
+      "node": "/cpus/energy-costs/core-core1",
+      "property": "frequency-data",
+      "reference": null,
+      "ego": "0006f15800091ff0000ae8f8000cb200000e7b080010114800130b00001637800019c990"
+    },
+    {
+      "node": "/cpus/energy-costs/core-core1",
+      "property": "idle-cost-data",
+      "reference": null,
+      "ego": "000000010000000000000000"
+    },
+    {
+      "node": "/cpus/energy-costs/core-core1",
+      "property": "linux,phandle",
+      "reference": null,
+      "ego": "0000001e"
+    },
+    {
+      "node": "/cpus/energy-costs/core-core1",
+      "property": "oc-frequency-data",
+      "reference": null,
+      "ego": "001b5fd0001cf610001e8c50"
+    },
+    {
+      "node": "/cpus/energy-costs/core-core1",
+      "property": "phandle",
+      "reference": null,
+      "ego": "0000001e"
+    },
+    {
+      "node": "/cpus/hmp",
+      "property": "bootboost-duration-us",
+      "reference": "02625a00",
+      "ego": null
+    },
+    {
+      "node": "/cpus/hmp",
+      "property": "down_compensation_high_freq",
+      "reference": "00130b00",
+      "ego": null
+    },
+    {
+      "node": "/cpus/hmp",
+      "property": "down_compensation_low_freq",
+      "reference": "000cb200",
+      "ego": null
+    },
+    {
+      "node": "/cpus/hmp",
+      "property": "down_compensation_mid_freq",
+      "reference": "00101148",
+      "ego": null
+    },
+    {
+      "node": "/cpus/hmp",
+      "property": "down_compensation_timeout",
+      "reference": "0000001e",
+      "ego": null
+    },
+    {
+      "node": "/cpus/hmp",
+      "property": "down_threshold",
+      "reference": "000000d6",
+      "ego": null
+    },
+    {
+      "node": "/cpus/hmp",
+      "property": "hmp_down_compst_ratio",
+      "reference": "00000800",
+      "ego": null
+    },
+    {
+      "node": "/cpus/hmp",
+      "property": "hmp_up_compst_ratio",
+      "reference": "00000200",
+      "ego": null
+    },
+    {
+      "node": "/cpus/hmp",
+      "property": "little-id",
+      "reference": "00000001",
+      "ego": null
+    },
+    {
+      "node": "/cpus/hmp",
+      "property": "semiboost_down_threshold",
+      "reference": "000000a3",
+      "ego": null
+    },
+    {
+      "node": "/cpus/hmp",
+      "property": "semiboost_up_threshold",
+      "reference": "000000fe",
+      "ego": null
+    },
+    {
+      "node": "/cpus/hmp",
+      "property": "up_threshold",
+      "reference": "0000020c",
+      "ego": null
+    },
+    {
+      "node": "/input_booster/booster_key@1",
+      "property": "input_booster,hmp_boost",
+      "reference": "00000001",
+      "ego": null
+    },
+    {
+      "node": "/input_booster/booster_key@10",
+      "property": "input_booster,hmp_boost",
+      "reference": "00000001",
+      "ego": null
+    },
+    {
+      "node": "/input_booster/booster_key@2",
+      "property": "input_booster,hmp_boost",
+      "reference": "00000001",
+      "ego": null
+    },
+    {
+      "node": "/input_booster/booster_key@3",
+      "property": "input_booster,hmp_boost",
+      "reference": "000000010000000100000001",
+      "ego": null
+    },
+    {
+      "node": "/input_booster/booster_key@4",
+      "property": "input_booster,hmp_boost",
+      "reference": "0000000100000001",
+      "ego": null
+    },
+    {
+      "node": "/input_booster/booster_key@5",
+      "property": "input_booster,hmp_boost",
+      "reference": "0000000100000001",
+      "ego": null
+    },
+    {
+      "node": "/input_booster/booster_key@6",
+      "property": "input_booster,hmp_boost",
+      "reference": "0000000100000001",
+      "ego": null
+    },
+    {
+      "node": "/input_booster/booster_key@7",
+      "property": "input_booster,hmp_boost",
+      "reference": "0000000100000000",
+      "ego": null
+    },
+    {
+      "node": "/input_booster/booster_key@8",
+      "property": "input_booster,hmp_boost",
+      "reference": "0000000100000001",
+      "ego": null
+    },
+    {
+      "node": "/input_booster/booster_key@9",
+      "property": "input_booster,hmp_boost",
+      "reference": "0000000100000001",
+      "ego": null
+    },
+    {
+      "node": "/nad_balancer/qos/cl0",
+      "property": "qos,table",
+      "reference": "001b5fd00019c9900016378000130b0000101148000e7b08000cb200000ae8f800091ff00006f158",
+      "ego": "001e8c50001cf610001b5fd00019c9900016378000130b0000101148000e7b08000cb200000ae8f800091ff00006f158"
+    },
+    {
+      "node": "/nad_balancer/qos/cl0",
+      "property": "qos,table_size",
+      "reference": "0000000a",
+      "ego": "0000000c"
+    },
+    {
+      "node": "/schedtune/domain@0",
+      "property": "device_type",
+      "reference": "736368656474756e652d6672657176617200",
+      "ego": null
+    },
+    {
+      "node": "/schedtune/domain@0",
+      "property": "shared-cpus",
+      "reference": "302d3300",
+      "ego": null
+    },
+    {
+      "node": "/schedtune/domain@0",
+      "property": "table",
+      "reference": "0000006400091ff00000003c000ae8f80000001e000cb20000000014000e7b080000000a0010114800000000",
+      "ego": null
+    },
+    {
+      "node": "/schedtune/domain@1",
+      "property": "device_type",
+      "reference": "736368656474756e652d6672657176617200",
+      "ego": null
+    },
+    {
+      "node": "/schedtune/domain@1",
+      "property": "shared-cpus",
+      "reference": "342d3700",
+      "ego": null
+    },
+    {
+      "node": "/schedtune/domain@1",
+      "property": "table",
+      "reference": "00000014000d17900000000f000eadd00000000500133dc800000000",
+      "ego": null
+    },
+    {
+      "node": "/thermal-zones/APOLLO",
+      "property": "governor",
+      "reference": null,
+      "ego": "737465705f7769736500"
+    },
+    {
+      "node": "/thermal-zones/APOLLO",
+      "property": "polling-delay",
+      "reference": "00000000",
+      "ego": "000003e8"
+    },
+    {
+      "node": "/thermal-zones/APOLLO",
+      "property": "polling-delay-passive",
+      "reference": "00000000",
+      "ego": "000000fa"
+    },
+    {
+      "node": "/thermal-zones/APOLLO/cooling-maps/map1",
+      "property": "cooling-device",
+      "reference": "000001280000000000000000",
+      "ego": "0000012c0000000100000001"
+    },
+    {
+      "node": "/thermal-zones/APOLLO/cooling-maps/map2",
+      "property": "cooling-device",
+      "reference": "000001280000000000000000",
+      "ego": "0000012c0000000200000002"
+    },
+    {
+      "node": "/thermal-zones/APOLLO/cooling-maps/map3",
+      "property": "cooling-device",
+      "reference": "000001280000000000000000",
+      "ego": "0000012c0000000300000003"
+    },
+    {
+      "node": "/thermal-zones/APOLLO/cooling-maps/map4",
+      "property": "cooling-device",
+      "reference": "000001280000000000000000",
+      "ego": "0000012c0000000400000004"
+    },
+    {
+      "node": "/thermal-zones/APOLLO/cooling-maps/map5",
+      "property": "cooling-device",
+      "reference": "000001280000000000000000",
+      "ego": "0000012c0000000500000005"
+    },
+    {
+      "node": "/thermal-zones/APOLLO/cooling-maps/map6",
+      "property": "cooling-device",
+      "reference": "000001280000000000000000",
+      "ego": "0000012c0000000700000007"
+    },
+    {
+      "node": "/thermal-zones/APOLLO/cooling-maps/map7",
+      "property": "cooling-device",
+      "reference": "000001280000000000000000",
+      "ego": "0000012c0000000b0000000b"
+    },
+    {
+      "node": "/thermal-zones/APOLLO/trips/apo-alert1",
+      "property": "hysteresis",
+      "reference": "00001388",
+      "ego": "000003e8"
+    },
+    {
+      "node": "/thermal-zones/APOLLO/trips/apo-alert1",
+      "property": "temperature",
+      "reference": "000128e0",
+      "ego": "0000fde8"
+    },
+    {
+      "node": "/thermal-zones/APOLLO/trips/apo-alert2",
+      "property": "hysteresis",
+      "reference": "00001388",
+      "ego": "000007d0"
+    },
+    {
+      "node": "/thermal-zones/APOLLO/trips/apo-alert2",
+      "property": "temperature",
+      "reference": "00013c68",
+      "ego": "00011170"
+    },
+    {
+      "node": "/thermal-zones/APOLLO/trips/apo-alert3",
+      "property": "hysteresis",
+      "reference": "00001388",
+      "ego": "00000bb8"
+    },
+    {
+      "node": "/thermal-zones/APOLLO/trips/apo-alert3",
+      "property": "temperature",
+      "reference": "00014ff0",
+      "ego": "000124f8"
+    },
+    {
+      "node": "/thermal-zones/APOLLO/trips/apo-alert4",
+      "property": "temperature",
+      "reference": "00016378",
+      "ego": "00013880"
+    },
+    {
+      "node": "/thermal-zones/APOLLO/trips/apo-alert5",
+      "property": "temperature",
+      "reference": "00017700",
+      "ego": "00014c08"
+    },
+    {
+      "node": "/thermal-zones/APOLLO/trips/apo-alert6",
+      "property": "temperature",
+      "reference": "00018a88",
+      "ego": "00015f90"
+    },
+    {
+      "node": "/thermal-zones/mngs-thermal/trips/mngs-alert0",
+      "property": "temperature",
+      "reference": "0000d6d8",
+      "ego": "0000fde8"
+    },
+    {
+      "node": "/thermal-zones/mngs-thermal/trips/mngs-alert1",
+      "property": "temperature",
+      "reference": "00014438",
+      "ego": "00011170"
+    }
+  ],
+  "energy_states": {
+    "A53": {
+      "min_khz": 455000,
+      "max_khz": 2002000,
+      "frequencies_khz": [
+        455000,
+        598000,
+        715000,
+        832000,
+        949000,
+        1053000,
+        1248000,
+        1456000,
+        1690000,
+        1794000,
+        1898000,
+        2002000
+      ]
+    },
+    "M2": {
+      "min_khz": 741000,
+      "max_khz": 2704000,
+      "frequencies_khz": [
+        741000,
+        858000,
+        962000,
+        1066000,
+        1170000,
+        1261000,
+        1469000,
+        1703000,
+        1807000,
+        1937000,
+        2002000,
+        2158000,
+        2314000,
+        2496000,
+        2574000,
+        2652000,
+        2704000
+      ]
+    }
+  },
+  "new_boot_retains_ego_dtb_source": true,
+  "runtime_tested": false
+}

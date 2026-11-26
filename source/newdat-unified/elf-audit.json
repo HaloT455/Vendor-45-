@@ -1,0 +1,5142 @@
+{
+  "source_image_sha256": "70d580771c738320e06271e169f6777b2464eaada8626484cf42997dc71ed923",
+  "elf_files": 733,
+  "classes": {
+    "(2, 1, 183)": 441,
+    "(1, 1, 40)": 292
+  },
+  "wrong_lib_abi": [],
+  "entries": [
+    {
+      "path": "bin/applypatch",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "52ec3edefcff1f1c028fea29e206591c8a9e66acd600f2ba561e4adc18cd9ee2"
+    },
+    {
+      "path": "bin/argosd",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "c28df389879edce66434039d702acb49918368f9bfcd29fc02affecb984ab3b2"
+    },
+    {
+      "path": "bin/awk",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "a13afe1398a864cfcec07c9a0ef78ee8c0ec1694a8be178faf65df8bd98f521d"
+    },
+    {
+      "path": "bin/boringssl_self_test32",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "37e0c8034689e38a15cae36112f4f686e6477bf24045aae821f33994a8d130bc"
+    },
+    {
+      "path": "bin/boringssl_self_test64",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "68a51400b03c85d3efaccad6461b6b1e50f05cd55f1f9b015c4c639fbbd2ec91"
+    },
+    {
+      "path": "bin/cbd",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "d66497bcb0228e00ffc297b884280feb4c45bd5f9385a3351559790589793bb3"
+    },
+    {
+      "path": "bin/cld",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "fb0175f887d8f8a9530beb5eeac4500dad5faa2a43ccc25e866efdf473bf6fc3"
+    },
+    {
+      "path": "bin/dumpsys",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "08ee387c3d0e3986749b3cb08dbbb8c4cf6815287c97508ff0edf33b84272ccb"
+    },
+    {
+      "path": "bin/emservice",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "20e8aced9135b73e0fd29bc684d9480f4e9b9d384c4a39bdf14cee656c4c9155"
+    },
+    {
+      "path": "bin/fsdbg_vendor",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "2913818ca6f116f37e708cfabbd470afae56f55b7ac4a17796bb075f470e9c16"
+    },
+    {
+      "path": "bin/hw/android.hardware.audio.service",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "976566c93d5949fca9a0988b508f760d1ea8367622b5cb874b8ba24459e4fcc3"
+    },
+    {
+      "path": "bin/hw/android.hardware.bluetooth@1.0-service",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "8c90a28f915169fffdd6de09249c07f3ab223a54d23c7d0118c6027530714d77"
+    },
+    {
+      "path": "bin/hw/android.hardware.cas@1.2-service-lazy",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "5ffd9f0cbc332b8edcf001deab8217a33500294ab9684ba0cfda7fec86cbff77"
+    },
+    {
+      "path": "bin/hw/android.hardware.drm@1.3-service.widevine",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "74f90614eeca40e61297b5605478c4d9b73889757d56ab1632333d5c67b82181"
+    },
+    {
+      "path": "bin/hw/android.hardware.drm@1.4-service.clearkey",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "34e9f22f2bce6ae43bca042d53e58e5e3c431fa1b2cfc721abcfc39e37d87173"
+    },
+    {
+      "path": "bin/hw/android.hardware.dumpstate-service",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "49f20a70bdc5296c43b61bfec71cfbb368c45233ae92c2d8c1efc2c1e444bd53"
+    },
+    {
+      "path": "bin/hw/android.hardware.gatekeeper@1.0-service",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "f60669b2e5c8c29d629dff281cedda3be4a8a00d54e433eb18d4351df12f6e08"
+    },
+    {
+      "path": "bin/hw/android.hardware.graphics.allocator@2.0-service",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "2956ed6ba00db678d35448fcdac66bea35be8d529fc258e241068a89d30d328f"
+    },
+    {
+      "path": "bin/hw/android.hardware.graphics.composer@2.4-service",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "a653f6caa88bf533f5b6cbdbe63221821cf3fec797d128a8bebdc2ae15621616"
+    },
+    {
+      "path": "bin/hw/android.hardware.keymaster@4.0-service",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "bb44d8c5dafbd78429a8a7893c4c2c073eee59a7ef703d1734211a0c59bb18aa"
+    },
+    {
+      "path": "bin/hw/android.hardware.media.omx@1.0-service",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "ba6746a1924e35e1a1206db3f4c64cb714063572beecee1eb53654a83f9c8b1a"
+    },
+    {
+      "path": "bin/hw/android.hardware.memtrack@1.0-service",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "4abea7e237300b1a8acb3e801fe411971287f710e25037d0cc1f10c4bce62c7e"
+    },
+    {
+      "path": "bin/hw/android.hardware.power.samsung-service",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "68c9df6562ff06691d20862ab0b5aed128158e0ae28c51f4da02dc45bef49035"
+    },
+    {
+      "path": "bin/hw/android.hardware.sensors@1.0-service",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "fe5b41c145de549c2a47d8e479e860be2571f741607941ecbbf5fb1da03cd062"
+    },
+    {
+      "path": "bin/hw/android.hardware.usb@1.3-service.coral",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "41b0bb91afab69e692d714cffa0ad4c772e7bc693b3d43ad374e92b7a86161a7"
+    },
+    {
+      "path": "bin/hw/android.hardware.wifi@1.0-service",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "31599111cd7a5658a4662a3964d1913f03b19600fc5177caca394a43b25f792f"
+    },
+    {
+      "path": "bin/hw/gpsd",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "3cb8e159712dc2e105ff0dd318ef95f3b49086a7e32595a7f417869d4dcec8b1"
+    },
+    {
+      "path": "bin/hw/hostapd",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "96f0967b4066eefe2cc067652e1bd31fa6e47bc6879c193714fbac6b75305ba9"
+    },
+    {
+      "path": "bin/hw/lhd",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "22075698ef8f3ee761a8a88558bce9483a021fc4c6eb032d79b1c493c1887c49"
+    },
+    {
+      "path": "bin/hw/macloader",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "6473d7b4809cb79371c0483a97ae2070c26b3c1d2843c176d330129292f51478"
+    },
+    {
+      "path": "bin/hw/mfgloader",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "61fa6510c1ed9676901cb35744643166ba2bb434286036fdb0fd49b430bd05c0"
+    },
+    {
+      "path": "bin/hw/rild",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "0c8f891fc659218394583b4f6be18e1231012d9b7b44ff31223b7cc345013e1e"
+    },
+    {
+      "path": "bin/hw/samsung.software.media.c2@1.0-service",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "732813de73e8abf555f46819e0f858b3408e034f74d87e84b795d26251c3937d"
+    },
+    {
+      "path": "bin/hw/sec.android.hardware.nfc@1.2-service",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "5db443fcb19b853e12055938ba8646e7b72490d7b95197b59d935bdf6c8a2d9e"
+    },
+    {
+      "path": "bin/hw/vendor.samsung.hardware.authfw@1.0-service",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "53b731ad7be12e15e8a098fff51f4b7329aac5bcd43b7ffb27e4cffa94fbfa39"
+    },
+    {
+      "path": "bin/hw/vendor.samsung.hardware.biometrics.face-service",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "ac5702a6cfff40acb964fee4d45c0cc54e9f3ab261776e5f474b2d444f8c5b62"
+    },
+    {
+      "path": "bin/hw/vendor.samsung.hardware.biometrics.fingerprint@3.0-service",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "15f960791bf9dacaa7db09d15e1218ecebd65744c74e137c4b611475e786e424"
+    },
+    {
+      "path": "bin/hw/vendor.samsung.hardware.camera.provider@4.0-service",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "2ab1c9cb66af78937bc1489aaed477015929fc675b09aa3376f5985ff1209265"
+    },
+    {
+      "path": "bin/hw/vendor.samsung.hardware.gnss@2.0-service",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "18bdb7db01ad07929506081791f534a4782f210823225fc1eaab3bd87d22ccf7"
+    },
+    {
+      "path": "bin/hw/vendor.samsung.hardware.health-service",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "0e7ef7fb7c729f60b7d2b89deece3631b9a985aaad21f51f82f92c87864f5b41"
+    },
+    {
+      "path": "bin/hw/vendor.samsung.hardware.hqm@1.0-service",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "d73d3e55107c0fc182ad8034e701b0b457b9731d80a98a456f0dc9dadc2b3028"
+    },
+    {
+      "path": "bin/hw/vendor.samsung.hardware.hyper-service",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "4543bdb9934bf2968c55fea0d66c002437c47b238a121a3fa9a671be4ea00c07"
+    },
+    {
+      "path": "bin/hw/vendor.samsung.hardware.light-service",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "718cad234504bd13948c48b4b5e8b415707a1754d262a7928f2f2c19167223a4"
+    },
+    {
+      "path": "bin/hw/vendor.samsung.hardware.miscpower@2.0-service",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "7e2dbbfcef96f8bd8ff96b0783349d65b010b2bafa7448d6e43a600e7d83545e"
+    },
+    {
+      "path": "bin/hw/vendor.samsung.hardware.security.drk@2.0-service",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "12c315f0ab56e08aead702daa908eb83bd04f54f5a44d64854d6a6b275559645"
+    },
+    {
+      "path": "bin/hw/vendor.samsung.hardware.security.skpm@1.0-service",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "dfb230876c65a1d9ae764140f290705beec5e3a9cb914b16e410212bfe1a628e"
+    },
+    {
+      "path": "bin/hw/vendor.samsung.hardware.snap-service",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "945b5c73931dfcab4c5e8c4314fa4b21bf77c1be270d483d66e62b41614c6d79"
+    },
+    {
+      "path": "bin/hw/vendor.samsung.hardware.sysinput@1.3-service",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "898517c83f5216ffe1149610d540cca7c8ac5508f87aa73d25c04913301e7a8b"
+    },
+    {
+      "path": "bin/hw/vendor.samsung.hardware.thermal@1.0-service",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "bf7a71cdea61ed56c26df431856737401462c80f861c36d802e6b67e9d8de7bd"
+    },
+    {
+      "path": "bin/hw/vendor.samsung.hardware.vibrator-service",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "0fb7d38a7decfceb4977b010cd08a26c64db1c1c4e37d3ac96e03d81888a5f4a"
+    },
+    {
+      "path": "bin/hw/vendor.samsung.hardware.wifi@2.0-service",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "59eb05ee367ae0bb395243a4b83900e72ea62cb0b11d89ca4b0957d8ca069a6d"
+    },
+    {
+      "path": "bin/hw/wpa_supplicant",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "2e9657169ca56848b8dd84b261b87bd4ee83dccdb80fdb84a76cd297f9e6610a"
+    },
+    {
+      "path": "bin/iod",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "3dc09b0a08330a3d1d8ab561dc394741e9f891f1f41e8c33b93dbd54380518d7"
+    },
+    {
+      "path": "bin/logwrapper",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "b5aa0e3c5927f73fa09b0c72dab06403fb1e352326135c74f8f40f4b2fa2b066"
+    },
+    {
+      "path": "bin/main_abox",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "5af6053d5110ba231f5b5b7ba8080e37ebd9c212fe35deb2b9ec824822a8f0fc"
+    },
+    {
+      "path": "bin/mcDriverDaemon",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "c3f3c9af2dc79fbb8fb21c510fb5b91ef66d92787eaccef486cac9cca23dfb4e"
+    },
+    {
+      "path": "bin/secril_config_svc",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "a97541f9dcc75b5697c97e45e2c4195493ef76da66e379ce378b9dd1db9b3157"
+    },
+    {
+      "path": "bin/sh",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "ce7a2b503652e978f76b03d8906a57f70220c9b5f30111e915d705f9eef40ed3"
+    },
+    {
+      "path": "bin/snap_utility_64",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "ee07c41520e282e7a51bfdb66a81db08adefed4e5d42d7d610774eff1784e5e8"
+    },
+    {
+      "path": "bin/toolbox",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "73fac907f377a555325c8b4a23297bee7822062fbce25dc0bdcb9b14f9c14d96"
+    },
+    {
+      "path": "bin/toybox_vendor",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "a3e5261e4b5f97d8fab14a5ff1668d314d3162a293ccd250b0ec96aaa965b65f"
+    },
+    {
+      "path": "bin/vendor.samsung.hardware.security.engmode@1.0-service",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "06880d4a515a927148f85107765396a732c30085e169ccd1075e39768ba90eaf"
+    },
+    {
+      "path": "bin/vendor.samsung.hardware.security.hdcp.wifidisplay-service",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "a11d1e5d988be00d393c6474b4aaf1a8bf0475a929299cd1fb13fe7ae1ca0214"
+    },
+    {
+      "path": "bin/vendor.samsung.hardware.security.widevine.keyprov@1.0-service",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "8a8046e2263f716d04acc6a75f773b3321cf28657f9f29ff37da1e438d892325"
+    },
+    {
+      "path": "bin/vendor.samsung.hardware.security.wsm@1.0-service",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "2001324ba6cefe5b8e62885c1594e3ef6a74cc7da2351a749d65ff9c25034f3b"
+    },
+    {
+      "path": "bin/vndservice",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "f95c9e7d3249783da3c92fec22bfba8afbee90e28389027598268ba35b45b32f"
+    },
+    {
+      "path": "bin/vndservicemanager",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "fae72ed9508e887ab0be96f3cc1b69859061a08c79a52acd77c7c1fe446e2c1e"
+    },
+    {
+      "path": "bin/wvkprov",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "7085717a187b3d6f931dd68eae39233e9788331a46b6ad14da2c950a8b03dd79"
+    },
+    {
+      "path": "bin/zcat",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "a3e5261e4b5f97d8fab14a5ff1668d314d3162a293ccd250b0ec96aaa965b65f"
+    },
+    {
+      "path": "lib/android.frameworks.cameraservice.common@2.0.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "a271fed11da3485f3b01492ba8f1dd59752130c56d0575cd86249dd8b8c230c4"
+    },
+    {
+      "path": "lib/android.frameworks.cameraservice.device@2.0.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "ec6fd4578d577096c72fcb98537f8571aee3a8002b193c397b1c08661324db97"
+    },
+    {
+      "path": "lib/android.frameworks.cameraservice.device@2.1.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "45e82ed2bacae1d59c03d8f2da47526cf185dee136afe7835d5cc825c039080f"
+    },
+    {
+      "path": "lib/android.frameworks.cameraservice.service@2.0.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "4ef82dca43acbeb84ee12dfae51a1321aad751b64631e49571c637bcf1dfa55c"
+    },
+    {
+      "path": "lib/android.frameworks.cameraservice.service@2.1.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "7886d7e48968929e9557d976199894f7bdc9adf612e7ad34d241ad984ff50d1f"
+    },
+    {
+      "path": "lib/android.frameworks.cameraservice.service@2.2.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "5c6b833fbad734ef7624182d0b426a1a7f2f537c3ce7341eb21ef5b20ae579d2"
+    },
+    {
+      "path": "lib/android.frameworks.schedulerservice@1.0.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "8c9476a59b7908178417a54d81e8e405ee7c0635a008e69823b5e724cbc98792"
+    },
+    {
+      "path": "lib/android.frameworks.sensorservice@1.0.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "68bfcd991cd969011b6ff51cb35e6b8a6118d33aeb961e6ab0520d8f2ff23a50"
+    },
+    {
+      "path": "lib/android.hardware.audio.common-util.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "7ba43436ebca4b82bf23d8bd205d10d707fdadfc17770b937f07d0589f877132"
+    },
+    {
+      "path": "lib/android.hardware.audio.common@2.0-util.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "1b63e044486b836c1bf3239052a09303422828d24bb7b3db379164d539725632"
+    },
+    {
+      "path": "lib/android.hardware.audio.common@6.0-util.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "ccc412403fb975a981d64102926834a5033ea61e36dd824abc70c754bd5646b8"
+    },
+    {
+      "path": "lib/android.hardware.audio.common@6.0.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "5ea1cf9a34b23ceabc394bbded947e7b2c6b52572cf7bb48e1e10ba8a1397967"
+    },
+    {
+      "path": "lib/android.hardware.audio.effect@2.0-util.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "4bdc54694c0a908365d4881170cc25d37b726a65f3f96a611a88cc6daa351eb7"
+    },
+    {
+      "path": "lib/android.hardware.audio.effect@2.0.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "6e46cfc0fafa634e5c459f1a39abbd422016f25a7026eac792d448acc2efa57d"
+    },
+    {
+      "path": "lib/android.hardware.audio.effect@6.0-util.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "56ac292508ed7abe506a3ce17578088e35cfb20ed4039bd9d1b25ff8d5e7459d"
+    },
+    {
+      "path": "lib/android.hardware.audio.effect@6.0.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "6cbf4e11a7e69aa9685b27febe906789dade357774d9bc091667c8f1113b7fe2"
+    },
+    {
+      "path": "lib/android.hardware.audio@2.0-util.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "28974e7a04fabd5e23c07c0f3aa7cc215140dc44c984c514ddfe76ef30a40086"
+    },
+    {
+      "path": "lib/android.hardware.audio@2.0.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "76ef04e6e5fc3de82196d2725649b7a7f29c6d3b90a76aa0be1884aae5f8f1f5"
+    },
+    {
+      "path": "lib/android.hardware.audio@6.0-util.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "8766c5d9f7e8cedfa6f6e5dd57785034891cf3575dd49752d46f589c705ae84d"
+    },
+    {
+      "path": "lib/android.hardware.audio@6.0.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "863c4c554e6f27a414a26dd2f4028e4a15f10ce0e36d4b15d4ce93c46e31de8b"
+    },
+    {
+      "path": "lib/android.hardware.biometrics.common-V2-ndk.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "3e8fbcbb4021682c4d3483b2241227b9ceb25a64d59e863be14bec8311ad1d3e"
+    },
+    {
+      "path": "lib/android.hardware.biometrics.face-V2-ndk.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "c273682c21a8977227f532ab90f9f8f1a3cddfcb10f8ca6b69c80a3d74a00616"
+    },
+    {
+      "path": "lib/android.hardware.bluetooth.a2dp@1.0.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "ab9f850f17057df294dbf32b6d2525f54f49a3499bb623171ee6ecd989894d2c"
+    },
+    {
+      "path": "lib/android.hardware.camera.common@1.0.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "60e7550091aa6609cd6dafb38386b7649003402c9728bdfb705ce8f92d23af13"
+    },
+    {
+      "path": "lib/android.hardware.camera.device@1.0.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "5b673f470a448e5f0403a2fac53ca8710e85cd32a15a67333579155bd616f8e4"
+    },
+    {
+      "path": "lib/android.hardware.camera.device@3.2.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "0ad008081a3a350c6019d94b7d90707c37d719b490c2e59c41c14b7a2daeaf9b"
+    },
+    {
+      "path": "lib/android.hardware.camera.device@3.3.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "c614dface393b95632def59cf1367bcb213808a934f11a02fcda0b6bdd84fa52"
+    },
+    {
+      "path": "lib/android.hardware.camera.device@3.4.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "af7e9bbb93b2d4ddcf9eb3a6bd90bf07cce820ed706d483248cc71ca93769008"
+    },
+    {
+      "path": "lib/android.hardware.camera.device@3.5.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "de98582fa5d18b8aab9e7077b143286fbcfb6aac65b1dc6febd9d2a8c049b65f"
+    },
+    {
+      "path": "lib/android.hardware.camera.device@3.6.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "253126f61b708dbe38ae24f98d103d161fbcf038894dfc125d2f602f3819e937"
+    },
+    {
+      "path": "lib/android.hardware.camera.provider@2.4.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "3be21cff8b9c52a27a9833f5383004028bcf1f1588f308289b27b3511d9b0ad6"
+    },
+    {
+      "path": "lib/android.hardware.camera.provider@2.5.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "bba2d6b4e61d75c1d5720f917daca30172e24dbceb0207adf4d599b9caa16558"
+    },
+    {
+      "path": "lib/android.hardware.camera.provider@2.6.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "dc6d1d5bfa6f77a1c57b9b0b3bd0f0b51e16923bc2003b9e940ae8ef20e75544"
+    },
+    {
+      "path": "lib/android.hardware.cas.native@1.0.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "2fdfdb871a3acef55ff660853a82dc8f9055b52dceb3720221364e0a2ea593f1"
+    },
+    {
+      "path": "lib/android.hardware.cas@1.0.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "48e6b6c4a69570b68972813746f21ebcce0648bbf1f82bccaaf46c506d0d6f46"
+    },
+    {
+      "path": "lib/android.hardware.cas@1.1.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "21c3952e1f5885cbe1d0bd5ceb0847f894fac164f6d087590d5e35cc6f553783"
+    },
+    {
+      "path": "lib/android.hardware.cas@1.2.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "6ae39d9c32136261e7ce2728a9ef53e1f326bf8a998efc5476aa903cfb94f707"
+    },
+    {
+      "path": "lib/android.hardware.drm@1.0.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "e8aa37c0421af20ed138b5e4f3c75dd5f1ffb44292e6c8884c36aa4625a1c3e2"
+    },
+    {
+      "path": "lib/android.hardware.drm@1.1.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "46cbc89eb1f5dc0a96f75fc28bacab7f4d95a58a5c82391f65bbc2f837eff9bf"
+    },
+    {
+      "path": "lib/android.hardware.drm@1.2.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "6efb33e81e7cafc8b5159baa792546f40414ec0e0f9cb603e70947b35727522b"
+    },
+    {
+      "path": "lib/android.hardware.drm@1.3.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "fd9173e2ad9c671bff330b377a3a188a5400101758aa21a7a6b5140ff8b44851"
+    },
+    {
+      "path": "lib/android.hardware.gatekeeper@1.0.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "7dfef22eb47d50083a698696ba057a8de1437d0bcea99a47288d8194039e6d81"
+    },
+    {
+      "path": "lib/android.hardware.media.c2@1.0.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "54ff9e370cc319e1d93a22e6efb746585d706e20bc28ca803d5ca4f5a5b288e2"
+    },
+    {
+      "path": "lib/android.hardware.media.c2@1.1.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "a101f227dbc4455596bca8c90877bf1cc776dfeb3029085feace443cd90fd9cc"
+    },
+    {
+      "path": "lib/android.hardware.sensors@1.0.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "c9a0004515147fc46737c1f0993a1747b6d75a3f51f8629171ccd5750527c9cd"
+    },
+    {
+      "path": "lib/android.hidl.allocator@1.0.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "52f06631d9b46cdde5104e396d5cb1533f5e85fbec15f7567b01f09c8ad3dea5"
+    },
+    {
+      "path": "lib/android.media.audio.common.types-V1-cpp.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "3e2a6b82bc0c1ec5f3b17e7dc897cc6543b08c658714a22200972d81efaaf765"
+    },
+    {
+      "path": "lib/audioclient-types-aidl-cpp.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "69becc0b8df8d7df45f410b0c644b2910aeff1b98e6e1c2ee488e204ceaf11d2"
+    },
+    {
+      "path": "lib/audiopolicy-types-aidl-cpp.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "046cb743c436fd6b8eab1739a553dd80781e91b6cbab1114c800f698cf7d3145"
+    },
+    {
+      "path": "lib/camera.device@1.0-impl.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "366e5cbbf0f690e45cdccc879552581536b9060151225916eed2a466b273efc1"
+    },
+    {
+      "path": "lib/camera.device@3.2-impl.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "85c7a9550a56f443c910acc894491dbec97239f0962b93b59c037f5d6c57af4f"
+    },
+    {
+      "path": "lib/camera.device@3.3-impl.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "f2bf02fdbb4552bc30caf524df7d87c3e7ed93fc3095e035ec414db091f25d71"
+    },
+    {
+      "path": "lib/camera.device@3.4-impl.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "d5ad607252463e693f5b94af6861741d52075b4cca888da5722ea646796542b5"
+    },
+    {
+      "path": "lib/camera.device@3.5-impl.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "7cd87432a471598f8c9b67868f5f69832e9148402107dc5427e8eba25a726ec9"
+    },
+    {
+      "path": "lib/egl/libGLES_mali.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "c3a5a910edbf4a8907f9fd5c3b991274472bb864a6576b53c5f6ad0abbf986af"
+    },
+    {
+      "path": "lib/framework-permission-aidl-cpp.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "3b3f5e5d92095b652e1de1e22bc38bf4404247fc06b77935b51c9969ffe3ba35"
+    },
+    {
+      "path": "lib/hw/android.hardware.audio.effect@2.0-impl.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "a662c17b1bfe9b93544d5fd59c50b86941a8609766e9ddca01570580490493af"
+    },
+    {
+      "path": "lib/hw/android.hardware.audio.effect@6.0-impl.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "4303cc57369abca3ade8f73726b80be9359cbbd56385544ffb204aa09437d362"
+    },
+    {
+      "path": "lib/hw/android.hardware.audio@2.0-impl.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "42bb15c55e953da48a79a2777e0266c6ac2dbaf0de94d688c9c2c3964eabfc92"
+    },
+    {
+      "path": "lib/hw/android.hardware.audio@6.0-impl.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "23b83867cde156ef28c797bac5b0869f859308c88c8b1ac179228596e58df7a0"
+    },
+    {
+      "path": "lib/hw/android.hardware.gatekeeper@1.0-impl.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "f8ea8413a4c2b55134a6a7114387d48b178a24fb4fe7687c3ea039db8d1da314"
+    },
+    {
+      "path": "lib/hw/android.hardware.graphics.allocator@2.0-impl.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "47f9f8df1ef26bdbe5caf9d38d38c329c78ff6c41937a7daf62b116516f46c6d"
+    },
+    {
+      "path": "lib/hw/android.hardware.graphics.mapper@2.0-impl.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "54ab8d2a716cff8afe6b2cdb7855fd137b8428a034b7bdf06faaebbc1433c1e3"
+    },
+    {
+      "path": "lib/hw/android.hardware.memtrack@1.0-impl.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "f794410111ff3dc3f6d42d38723c69f7854e58a999b4dcbeaa037261ff1945e2"
+    },
+    {
+      "path": "lib/hw/android.hardware.sensors@1.0-impl.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "e9eac9456da2b64365d236a9dc07f7e3334899ea8ee773c59e60462a7ce1444b"
+    },
+    {
+      "path": "lib/hw/android.hardware.soundtrigger@2.0-impl.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "0f3571a98f1c0dfd0633e2edab0922a4aa93afdc16d7f6023b24d699e000d5a8"
+    },
+    {
+      "path": "lib/hw/audio.bluetooth.default.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "ed83ebaf161090f3911abe674f8ad26e5a41d982ac6f418a3be52236c236c30c"
+    },
+    {
+      "path": "lib/hw/audio.primary.default.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "56abe7ed432fca3ce35e4ea973914acb5e5c89cd216c5f45bcaf54943972b097"
+    },
+    {
+      "path": "lib/hw/audio.primary.universal8895.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "c062da4c27981efed6276970b1fc1fd6f72af4375887552b827cc9973e8e61b2"
+    },
+    {
+      "path": "lib/hw/audio.r_submix.default.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "b21c9ca20162693702b4f1fffe8a0f0b32677e60f797996adceb929c34aa5bb2"
+    },
+    {
+      "path": "lib/hw/audio.sec_primary.default.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "eb78d0f34873e9cb84f0650eef288495a41a817c8a0ecfa6a8ded179573c5d89"
+    },
+    {
+      "path": "lib/hw/audio.usb.default.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "fe61d400e4b861f487e9009f3f6829d7dce0e21a0da4f88ca437b6afc5ae8a6b"
+    },
+    {
+      "path": "lib/hw/camera.universal8895.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "520cdbd708043b5d9cda233be25207a4ed2d004def3d8f794926eff89a42be05"
+    },
+    {
+      "path": "lib/hw/camera.vendor.universal8895.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "2779dd77adb6add9a4609cc45d70654897999398c510e8eecbf6880223ca802f"
+    },
+    {
+      "path": "lib/hw/gatekeeper.exynos8895.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "e8a3d6f5c346e92ef5f23e10b44fa9936f06724a6a80f7bab841ec7fea70f928"
+    },
+    {
+      "path": "lib/hw/gralloc.default.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "ed6389a3544d122de02f3c414057c85d630e23d5d272a2f543d165e69a434687"
+    },
+    {
+      "path": "lib/hw/gralloc.exynos8895.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "7f7ce61ebb9643659288e3b1f00f7e2205e1b2d0b2b79b96751f5894c4c97c47"
+    },
+    {
+      "path": "lib/hw/hwcomposer.exynos8895.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "25eea2082eca479bf322809b53ff2887f77854ce5f8ec2208469e222e305dc67"
+    },
+    {
+      "path": "lib/hw/local_time.default.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "b31922cdb8104a8aa13910a9b8b804256377ac3ad28784607ce2a71c532a2f40"
+    },
+    {
+      "path": "lib/hw/memtrack.universal8895.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "e9fdce4aa13b477445c1e17ba5b205dd2a7801d6afa2365421bdc12bdf1e6803"
+    },
+    {
+      "path": "lib/hw/power.default.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "3f9a158a10a4f2cf09bee791ac9863f2d837983c7e36b928ec9894e7142a1c92"
+    },
+    {
+      "path": "lib/hw/sound_trigger.primary.universal8895.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "f24f389912f423004be3c9efb5d95682f286f8e16005d62fedf0ffdbb2276c8a"
+    },
+    {
+      "path": "lib/hw/thermal.universal8895.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "3a891747ca602f418a2d074db8a1a4f7242d9106810ef5eb0be6002b7153aade"
+    },
+    {
+      "path": "lib/hw/vendor.samsung.hardware.audio@1.0-impl.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "137f7c280111ba388070ab1424095c50cabc6bf305c6b181e4544b89c4f92f53"
+    },
+    {
+      "path": "lib/hw/vibrator.default.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "2fb28e6c70a972a41c778076102e4bebc549d3d5962c224af7b88ed93344d1b5"
+    },
+    {
+      "path": "lib/libALEX.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "924dd0fa0f0a2cfc1f5fa9bed0fb5ad6073459823ccff62b5decd5e976205da4"
+    },
+    {
+      "path": "lib/libExynosOMX_Core.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "d38165e3a013e39daec76e6c91763ac11b91c94dc8b9437dc9f2ecbaac36e3e2"
+    },
+    {
+      "path": "lib/libExynosOMX_Resourcemanager.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "88e9281e669779b9e44558306f4bf1d5fdd1fa2079c3a706546f5ecf9cc8cd27"
+    },
+    {
+      "path": "lib/libFaceService.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "d8d88e4952f11d868581e7ee35030d0cc63e9043d9e11cc002eecd09e26c3cf9"
+    },
+    {
+      "path": "lib/libFrucSSMLib.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "34cd53f433e1d1bc1fb27156102951ddd0749c2334d24beb130596cc523cc479"
+    },
+    {
+      "path": "lib/libGrallocWrapper.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "c4e677313aa153b6b2998ff122a6b05b11f2bc670bee2bcf236be80d30245cde"
+    },
+    {
+      "path": "lib/libIDDQD_core.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "745ac0a33e2a87dc6b62566e9f243cf57bcff37d45e094db7d8d178c64de1590"
+    },
+    {
+      "path": "lib/libIDDQD_interface.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "c565c78157884d5f563c8fe428c16803e1af2db89dab9aa2d121794a46206b08"
+    },
+    {
+      "path": "lib/libMcClient.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "220dc6c905df02f079e07f9ea0633c1154d570663cc0d7fd71998b0abfdd177f"
+    },
+    {
+      "path": "lib/libOpenCv.camera.samsung.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "b120147575ea8d2dcd3624963a613b1e31f3d61d696685493c2f30eb484b6f2c"
+    },
+    {
+      "path": "lib/libSamsungPostProcessConvertor.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "cff43f5bb13bc506e720e295261cbf8c80c3438236b59c3d65704a0cddd2fb63"
+    },
+    {
+      "path": "lib/lib_SamsungRec_07010.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "9be66bbf54fac80d9fd6f3c62a3252b9cfe0ea0efbd3323f79515531e0cf1679"
+    },
+    {
+      "path": "lib/lib_SoundAlive_3DPosition_ver202.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "50231f4990ce5f79fd355256c90c353f946b8070e2549ad57ca48f32304e9fe7"
+    },
+    {
+      "path": "lib/lib_SoundAlive_AlbumArt_ver105.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "d8b2d82cf422f1ffd9a884b01c3057bcb32458f2167f7f501fedba31cee36fa4"
+    },
+    {
+      "path": "lib/lib_SoundAlive_SRC384_ver320.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "43e3feb8c0ef461fffda51bdba1925c8c845be0d91f461c8fb3bcd31f8c57579"
+    },
+    {
+      "path": "lib/lib_SoundAlive_play_plus_ver400.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "b456cf671d1188e328d2fa23c12c182eb9334daa735b5be195dde55037fb0193"
+    },
+    {
+      "path": "lib/lib_SoundBooster_ver810.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "f32c3a0b0074c3b0b1e2c914e742ba77f67a60c014ef334f13f41144daab0eb6"
+    },
+    {
+      "path": "lib/lib_soundaliveresampler.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "d70c7b6772a1cd0db0425590f62c7885f7b5d8e272a89042631ba44a5f0f07c0"
+    },
+    {
+      "path": "lib/libacryl.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "17f2ff5c679c6cfcdd21e6981d45c8b8600713e38cfb2e5a7a35a42a93dae048"
+    },
+    {
+      "path": "lib/libalsautils.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "ba21778db41af834d56411a5a9cf6c2d039bc29a1a4f0087a530085581e335e0"
+    },
+    {
+      "path": "lib/libalsautils_sec.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "024e4afbda9c4b1f328192239bb451d45ea98e2010958e0a1b1acbc091e7d0b5"
+    },
+    {
+      "path": "lib/libaudio-ril.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "e124788a4996df5097939fd0e3765acfbf90192c9cd92b279e44201b66b8c120"
+    },
+    {
+      "path": "lib/libaudio_soundtrigger.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "abd6d8c8b09be7aa7708227946571ba0bafa34d4762652e6aae6695d8ace40f4"
+    },
+    {
+      "path": "lib/libaudioclient_aidl_conversion.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "34b9bd0efbe1f6285061de6177ac868c296f10f0d678f2a8fec7e8d501db6656"
+    },
+    {
+      "path": "lib/libaudiofoundation.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "6ee708d7add256a4a92b1a847b64574a517dfd1830d9b9277c63e156e8eab979"
+    },
+    {
+      "path": "lib/libavservices_minijail.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "b8cf4d5d008d9d570f12b3b1bb119b6c605afdb5e6a00a666d52b3235ef4ba59"
+    },
+    {
+      "path": "lib/libbluetooth_audio_session_aidl.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "155c55954710c912e9c5c9390aafa3d9bd5c67fd32607cafaea2b7747f6618ba"
+    },
+    {
+      "path": "lib/libblurdetection.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "e6621c5dc75df2604bbf9521743b0b4198d08d4a22b869398795cb05fc64f3d4"
+    },
+    {
+      "path": "lib/libblurdetection_interface.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "9b11d7c0894f30b07686588f0128d9c0e51154a849696789ed4547caceecd187"
+    },
+    {
+      "path": "lib/libbt-vendor.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "c2927e9fd400e9299bba4e5955974e07d82bc02f2f8df1dd15892e435a7ecbbc"
+    },
+    {
+      "path": "lib/libcamera2ndk_vendor.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "6435ea85f9042156d00dd5774f8e7b4f9be83757dd6ed2e13a5ed34585dd09bb"
+    },
+    {
+      "path": "lib/libcamera_client.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "aa543f7f627511d2232ea5295fd69565d9228abf72535b5f3427ed42c11cdec7"
+    },
+    {
+      "path": "lib/libcamera_shim.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "a720f2137db4de13da2e84ce38360e5c99bf119ba265fe79e7ebba90c5991c5d"
+    },
+    {
+      "path": "lib/libcodec2_hidl@1.0.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "db6208e79714d37eb0f6fb37d4b725a4c0015079bb0197d23cd290dc56af8295"
+    },
+    {
+      "path": "lib/libcodec2_hidl@1.1.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "aff664150441055b217d7dc8c06c025dbe65172c831442f87a6504b69a5935a3"
+    },
+    {
+      "path": "lib/libcodec2_hidl_plugin.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "85ba6fe18c2a13bd57e9fa231b7d4b33f9dd03747a4f91e31f249bf109057f2a"
+    },
+    {
+      "path": "lib/libcodec2_simple_component.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "2f4b891fe42d896f750ff2d9909039148478ade1628fe74b7ee399f9430339fc"
+    },
+    {
+      "path": "lib/libcodec2_soft_common.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "ecb1fd2bb7ee397769fc3eb85021c7e9b356ea2ce2ecc52c570292769a72dbfd"
+    },
+    {
+      "path": "lib/libcodec2_vndk.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "adf7f55822a139938a99cf0bbaba9f72463e45e42b720de626bff1955b502422"
+    },
+    {
+      "path": "lib/libcodecsolutionhelper_vendor.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "371781b294538f9abe415982376ee5eaee52663d8f1d4c4503790023a5b476d2"
+    },
+    {
+      "path": "lib/libcsc.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "003e6f4866ef3a1848745eb540203f929235eae042c3de3b2479e2f6456c37c3"
+    },
+    {
+      "path": "lib/libdemangle.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "f65be2c820682887265282721dbd12e2f7c9b0376624267c3f95bfea6404a4a5"
+    },
+    {
+      "path": "lib/libeffects.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "ae40cfbc779cd02610414e2075d9e977bfb6096d8ee24894b40cfc588e9a1962"
+    },
+    {
+      "path": "lib/libeffectsconfig.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "97acf5043998ed0d9b659b6461d0cdfed9172a76bd0a64e2ec17fdef22c9d792"
+    },
+    {
+      "path": "lib/libexynoscamera.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "d1215745a7312c9ddf8ff9c015245da53acceb041e22d3d610a5a6424c142f43"
+    },
+    {
+      "path": "lib/libexynoscamera3.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "54a410bfbf94455668fbd5a8f286ad08d330a5555ae676f35d8b903f8132966b"
+    },
+    {
+      "path": "lib/libexynosdisplay.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "735402d77b05de444304cf8686d42480573d46914ad204cafd951980922b2457"
+    },
+    {
+      "path": "lib/libexynosgscaler.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "53d3198c21ba852dc39d5182bf56030f6fed1affddae13883773649a658ebd80"
+    },
+    {
+      "path": "lib/libexynosscaler.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "a99588871c1b5ae361b499198f2d5eeb81f09d449fbad5089b56fc01db85c543"
+    },
+    {
+      "path": "lib/libexynosutils.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "0c3dd5e62689d981b50e99fde10e581ceccd8dee8465880c3193257dbe27cbec"
+    },
+    {
+      "path": "lib/libexynosv4l2.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "3020433cb8465ec9f05e96df5be61778b1c1a243c3f79f311c307b3d88d017aa"
+    },
+    {
+      "path": "lib/libfidoauthnr_v2.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "a8663416458e9b51a0988d2277a55542c408db75b2c97b6a52226bc446a054d8"
+    },
+    {
+      "path": "lib/libfloatingfeature.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "cb5592b2c365fa5a86bb5acfbd7296414a8fd7b60cb6a867ccf4a8a8dfcf1d8e"
+    },
+    {
+      "path": "lib/libfocuspeaking.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "21175fe4fc2581c4a4990a79c7b23f8342c368383cec0534ea0a5b293df93258"
+    },
+    {
+      "path": "lib/libfocuspeaking_interface.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "884b73e014b1e1ac9c67ef3832470b52909865393521018a8cfa5b6b93b18f99"
+    },
+    {
+      "path": "lib/libgui_vendor.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "93c94f53d6abeb863864429510450b8fe24585c0f53f3f6ba200ad36eb7af3a2"
+    },
+    {
+      "path": "lib/libhal.wsm.samsung.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "02f907b529c564e4f473b3df6c11ec36f87de5f91a5f83f206231d1c05a03fa0"
+    },
+    {
+      "path": "lib/libhidltransport.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "76642b365482f465ab2bc13c3245f4a5254daece68a20886d6ce26e292d03a6a"
+    },
+    {
+      "path": "lib/libhifills_interface.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "2dc26e5dfd2ddde4d942f57e75eb2ff407d48707ab47a65234497a18929bbb79"
+    },
+    {
+      "path": "lib/libhifistill.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "51d6b3fd4939165ef14e9331d92efd2dfa4a8b57b908674fb0a65329cefdbfbc"
+    },
+    {
+      "path": "lib/libhifistill_tuning.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "842fcca8725b72722f7becd6c4e0f5dcd01608c6f171cd5e21a3d0debaf741b7"
+    },
+    {
+      "path": "lib/libhqm_hwparam.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "b31cf3b56437801e16f2b679c8f564636255a0ff0a45fc4c4b84f097fac005cb"
+    },
+    {
+      "path": "lib/libhwjpeg.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "30960cea4777f9cdab78d6934a96cc8cbcb1b8024fde20beff90eea09c8578da"
+    },
+    {
+      "path": "lib/libion_exynos.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "115ac30a740ef8f8e1b143f5ad5ee7c920eee39ab0b02f443a9980d75d1a6100"
+    },
+    {
+      "path": "lib/libiva_android_hal.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "e2da62f4ab2330fa39cd63f9dbf7a62417bca0dacad1cf87e97d823b5e28ece0"
+    },
+    {
+      "path": "lib/libmediautils_vendor.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "dc4d98e0c96fe5c38d41a76cb99d3ccef0cbacd62c531faff7f2944f11d4191a"
+    },
+    {
+      "path": "lib/libmemunreachable.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "d22df6c667b09ca1f8eb61616b6910f927aafb128d7d51683dabf5cff6df9fb5"
+    },
+    {
+      "path": "lib/libnbaio_mono.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "b83ee81e75bc27d78cd4a4e7a748addc187061f99b0d02581c6ab738f38b0813"
+    },
+    {
+      "path": "lib/liboemcrypto.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "050ccc7bb1c8b1d6b86636964d93e309e36bdfc71ca6cf3eeba1ad8410d8a39d"
+    },
+    {
+      "path": "lib/libopenvx.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "7b3dc64d999034f6d2902a0857f08629f9ac83603c7dd2c4a933939a96378828"
+    },
+    {
+      "path": "lib/libopus.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "cbb7636e6ac6a2a9ca18f360305edb7da8357fd6adf1f7256395b58f6c2af0cd"
+    },
+    {
+      "path": "lib/libpredeflicker_native.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "b2666d860be3b6c97064830d5e1e6c695eb9027875a3578b88f9b96c30499858"
+    },
+    {
+      "path": "lib/libprofileparamstorage.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "b575ba1ce98bd0058057a90a5e9d36a2623d2ada7757ac133856caaa7481377b"
+    },
+    {
+      "path": "lib/libprotobuf-cpp-full-3.9.1.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "4c89793d7817a13eb2a8f7e6e4558dff1fce5e34e72edf2f9d0fa110cc113998"
+    },
+    {
+      "path": "lib/libprotobuf-cpp-lite-3.9.1.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "4acba09c8b9621955450bca17ff9f8049fbecf970a9e07a24335ba3786d21290"
+    },
+    {
+      "path": "lib/librecordalive.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "8bd1452c855cd941991f30c4663ae69c0c328e2d10f72de3d2b25865d059ca5f"
+    },
+    {
+      "path": "lib/libsamsungDiamondVoice.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "7507ddfc6d9dff2b5d991cbc4827b8ace54bca74c05c6e78f3d908d1019ee1dc"
+    },
+    {
+      "path": "lib/libsavsac.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "9a1c2b8f233199ea3253f0d50778b236d2102de8f8ed23a3fb444a1ffd7020da"
+    },
+    {
+      "path": "lib/libsavscmn.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "2642bd1ac4582d60c87c6011fec5f5839cb04c6e39ded3035efc100b8bf3db63"
+    },
+    {
+      "path": "lib/libsavsvc.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "7423d346c3f895af4c83ba9c40a51273d1e147c3aa9b451da61481f5efb5c2ab"
+    },
+    {
+      "path": "lib/libscore.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "d16356e68ec6bee27cffd56740cee155a41ca4de502b83eb271bbbac06cc2b88"
+    },
+    {
+      "path": "lib/libsecaudiocoreutils.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "28fdc54fafc5f0504ba3a7d3f1d71f294f0cb4107a692c04db603277a5a07cb5"
+    },
+    {
+      "path": "lib/libsecaudioinfo.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "06699309c245997f3c9583debd900ede57ca6d2bd89874904d96edf610470e25"
+    },
+    {
+      "path": "lib/libsecfr_engine.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "8588232e3a3dcc19ea9022dee1b8aec77dd523adf965bb391b0385d8b587558c"
+    },
+    {
+      "path": "lib/libsecfr_model.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "26941a4e511ae7d248a5109c2af10a8674a63caad2a41bbc2edf78c7976b86e8"
+    },
+    {
+      "path": "lib/libsecnativefeature.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "2c47e712d8f6e703faf03e5c4119876fdfeca9cbdd60850413670763dba4b470"
+    },
+    {
+      "path": "lib/libsecril-client.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "2a39f1c75c271cdac29821b627016929044777f01509bb9024339fe001fe8c66"
+    },
+    {
+      "path": "lib/libsehbluetooth_audio_session_aidl.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "5ff7c0aef698b953dd445d0dd86178f6a87bb3d845c9c58f912f506f27b846f5"
+    },
+    {
+      "path": "lib/libsemnativecarrierfeature.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "22212a2d91fa218842eba5d28d24c61a7fd026a580e19937065291a871aa6115"
+    },
+    {
+      "path": "lib/libsensorlistener.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "af43e61dab021c1ae54837d455f6d5da6d395066395aeb81d79bd60f0037f6c3"
+    },
+    {
+      "path": "lib/libsensorndkbridge.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "b64f69d627f992f20743093660f138c242f840565883284b0a4ea8a9edebaf83"
+    },
+    {
+      "path": "lib/libsfplugin_ccodec_utils.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "8856f16747962db3d87ddd4353c208b4a73079022d688d8abf9b7ba07b1687cb"
+    },
+    {
+      "path": "lib/libshim_camera.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "1fd6dbbae2fbb129928646f9a668ec1b63278bf1c69ec6b80461be45a7dc8d8c"
+    },
+    {
+      "path": "lib/libshim_idiv0.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "302969ac7ebdd6b1c41a1f5d5970bbbf2b255aab72607b540ad4de424f1f950f"
+    },
+    {
+      "path": "lib/libshmemcompat.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "981a751e25cbf06ce2faaf1c02b908f9a5022b1f269dd8cd2e63ba7ca838e4a0"
+    },
+    {
+      "path": "lib/libshmemutil.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "4199a8c94b62f8280ec23717e96a98e9db95c03956fd8cb876520f6f71f6e5c2"
+    },
+    {
+      "path": "lib/libsmartfocus_interface.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "f19c57267f495fb52d466b9d29715161cdd045d9d84c322f3ff19ad7c63cd0b2"
+    },
+    {
+      "path": "lib/libsmartfocusengine.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "5af5a91f5a11a43de6969c9269a8b268af6bc944e957dd84369decf7f44c9f1d"
+    },
+    {
+      "path": "lib/libsnaace.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "573065f9ca4f5faab16c322d8be39aa70375e92ed2b58db2b6c866a9a78dec24"
+    },
+    {
+      "path": "lib/libsnamrnb.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "9fac04c54b487c11998aacb5c85c4415ec47edce51016b477bb610620a85affd"
+    },
+    {
+      "path": "lib/libsnamrwb.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "35891defc516eb9a37421613f188a33f6ec26dfd8166226efc66182449b988a6"
+    },
+    {
+      "path": "lib/libspatializerparamstorage.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "53a2e6eaec4359cfae70fcace4ffb98b20b7ab2945486332da58f723d2d0009f"
+    },
+    {
+      "path": "lib/libspeakercalibration.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "c6545562134b134f53b4a4ce6e3dc04ffd3f495d7f2a442e4b114808e0337717"
+    },
+    {
+      "path": "lib/libstagefright_amrnb_common.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "1cc70a2648b9a0597f00f052875d5aba6c6f66ed732001ec3ac1e9aaedd9a83f"
+    },
+    {
+      "path": "lib/libstagefright_bufferpool@2.0.1.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "1aba4d8daafd1626037cf4f1babbc3df4689f5161d4557cdb52768d839dd0973"
+    },
+    {
+      "path": "lib/libstagefright_bufferqueue_helper_vendor.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "e85e7ccac8fc01dc460e2a902379061f6bcd98afa9e4f922b3db7efc33b0e64e"
+    },
+    {
+      "path": "lib/libstagefright_enc_common.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "d11df80f9431adc33a3ff4813d911b38a525102a5e2cde7afefb70d3940fe8bb"
+    },
+    {
+      "path": "lib/libstagefright_flacdec.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "1099d7258b63cf5024ed180fe47f67c307aae48c8bf9eb774531650163f4db16"
+    },
+    {
+      "path": "lib/libstagefright_foundation_vendor.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "64859a232eef61ca4957e7776619722e1fd5e28b20428584c17f0adfa8323b57"
+    },
+    {
+      "path": "lib/libstagefright_omx_vendor.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "f5602183f364f621960a8fb2aa996f696184f75a0953d73390d807abceefc662"
+    },
+    {
+      "path": "lib/libstagefright_soft_aacdec.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "8946c6d2d94fc147806b2b05d169e5ee643084b3b6de0c531bec67dd58c391f5"
+    },
+    {
+      "path": "lib/libstagefright_soft_aacenc.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "d98927b384b5d7054329bc895dd6df799f16464aea556a329b37fef8ac3c0b2a"
+    },
+    {
+      "path": "lib/libstagefright_soft_amrdec.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "1f9f15e940bdf863f699aa00622f457bfb282443e11bd7507b4c922dd44f8dd0"
+    },
+    {
+      "path": "lib/libstagefright_soft_amrnbenc.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "ede4f6f0e3b8ce5165bf17cd592d52a525b10c201781fca1370d1b6242072194"
+    },
+    {
+      "path": "lib/libstagefright_soft_amrwbenc.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "2fb085468b24ab191628b56573578955ac20ef85c7897a3ec706f2e89c2a118c"
+    },
+    {
+      "path": "lib/libstagefright_soft_avcdec.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "aa2fbdebaf4882129a62599fb32f5765ecfef0ed47529a80b634053c0a3824fa"
+    },
+    {
+      "path": "lib/libstagefright_soft_avcenc.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "dae2581cc106438cce3e80b90269c9f81e40f852f8abb1f41c06403f74acc265"
+    },
+    {
+      "path": "lib/libstagefright_soft_flacdec.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "505089e5fe2c96b889f102be88b37457e7126ead6eed2e1bb1a561f0a53fb296"
+    },
+    {
+      "path": "lib/libstagefright_soft_flacenc.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "4649902f8112471ce671de28ec5261486b6aed36557784ddb9aba9002c2f3126"
+    },
+    {
+      "path": "lib/libstagefright_soft_g711dec.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "84121c556de50f4c7f686b3cbc4eeb7b0f3e6f955635a9e41f7834bd301738c9"
+    },
+    {
+      "path": "lib/libstagefright_soft_gsmdec.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "30766d1629c78eae4d0a49133cc596d2aaa55de1210703e72facf7c665fe4306"
+    },
+    {
+      "path": "lib/libstagefright_soft_hevcdec.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "089179986abd4e2896c6af512293326aef895ca2c639e56adf6fa0d83090364f"
+    },
+    {
+      "path": "lib/libstagefright_soft_mp3dec.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "69b4eaf20cff9cae21a916359a5ab4a7574d4da150d39ac9306cb2d10034dfe5"
+    },
+    {
+      "path": "lib/libstagefright_soft_mpeg2dec.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "7f394b94b696aa5a0a07f70bca427af86ae76a4870e4834ae02662f655cbf8b8"
+    },
+    {
+      "path": "lib/libstagefright_soft_mpeg4dec.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "57f81ee2a745da5145925c41112ea29163d9fa9b24b30ee5328fb116a9208ddb"
+    },
+    {
+      "path": "lib/libstagefright_soft_mpeg4enc.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "a633c09d8c9776a09b14bbc71591b989abb6e1dd7f649bc90efde5232123367b"
+    },
+    {
+      "path": "lib/libstagefright_soft_opusdec.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "71f19cab8653d0e2f9e5b4804598f6d00b1c4e2beca0e70c3543da80683328d2"
+    },
+    {
+      "path": "lib/libstagefright_soft_rawdec.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "d5f8e2b6ff7fd02b2bee902782ee697ed2271d3324e14cb37db0bb883b6ed282"
+    },
+    {
+      "path": "lib/libstagefright_soft_vorbisdec.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "493c199f798299e6e9b09b74ec314735f8a9a14d9cc6f954887a1d5734ab4c66"
+    },
+    {
+      "path": "lib/libstagefright_soft_vpxdec.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "9d4cff7bccdf68db5d0db22fede4560d35a7a2041922f419a4651f7867239437"
+    },
+    {
+      "path": "lib/libstagefright_soft_vpxenc.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "414f2b6d0bd6d19a244b6df9e7796052dc68ffc991fe611539eba447dadb6b81"
+    },
+    {
+      "path": "lib/libstagefright_softomx.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "cceb615bd295a959c215450ada53204516e2502ad48fed90cf4eac1aca21ab43"
+    },
+    {
+      "path": "lib/libstagefright_softomx_plugin.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "a4bba4299f2588e655e52a1ef3e226d92052decef603bfe7384a3b464609e188"
+    },
+    {
+      "path": "lib/libstagefrighthw.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "7b50b44f3eddddd7b257f3474bd0a3929a2cd3f06b17c6aa870135a65ea3c700"
+    },
+    {
+      "path": "lib/libstdc++_vendor.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "e5e48eb82ea2b49bb8496d63bf70dd3b0ab431d82005f077dc4fda077af130f6"
+    },
+    {
+      "path": "lib/libtinycompress.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "71ddea1c91747a224fd776183e1cad2ac5bc719964032ea5e9e9985eec6e3db1"
+    },
+    {
+      "path": "lib/libuniapi.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "138adb4e67af2cf10094ca8ce06e06e7e329fa0f5c54309d20bb664c2d4b7245"
+    },
+    {
+      "path": "lib/libuniplugin.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "2c7ef58532aa803772c8be5e62b16d0b7398b29a4c3802477690518cc68d0f29"
+    },
+    {
+      "path": "lib/libutils-v32.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "47168bb6b453162023efab52c2f14910f1e53444f3785626dc9a9f63f8f0920d"
+    },
+    {
+      "path": "lib/libvdis_core.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "ac7163e71d56ee32e9c83e8d73edd9f6820adc4677d2c18685e46fc7cf816d07"
+    },
+    {
+      "path": "lib/libvdis_interface.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "e38023f80829e1d3afb5c0411753894f31cf14d495c9606e041b4ff7d5cbc9b6"
+    },
+    {
+      "path": "lib/libvibrator.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "ac059f2f653b3fc6db649cf8fa8cd6f2bb5be60cad0d8c86da50fd4eb23a74ea"
+    },
+    {
+      "path": "lib/libvorbisidec.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "8bdf1f9d3018e4ff2ffbc0e8b764244a6ef6e3195b6636783abcac0dc55b253a"
+    },
+    {
+      "path": "lib/libvpx.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "bb2c07cc92480c76b920224d153618fc42af6ad19c69a7f92b11c2fb6e671252"
+    },
+    {
+      "path": "lib/libvxu.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "32cad5a697d3ace9ddb2fb2a4fb8d3554734bf8dadb71ff4715c9ebb6d303f35"
+    },
+    {
+      "path": "lib/libwpa_client.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "f486e63b7672cde47afa432b0b0613a310779a1c23cf3016374ac80840edb224"
+    },
+    {
+      "path": "lib/libwrappergps.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "d5b3df97e9c99c2fcb7173e8fb4785646fcb90fe1b84d289ad347c0e3acef706"
+    },
+    {
+      "path": "lib/libwsmd_functions.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "b2907e736c949a6ad2d75d40e93769872ab45e22a5887a888fa42a7183c90f8b"
+    },
+    {
+      "path": "lib/libwvhidl.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "e529ca66f08f30b0d2436db00e7d3382a44c3a06feede2bec8f9b864c40a8bb7"
+    },
+    {
+      "path": "lib/mediacas/libclearkeycasplugin.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "19ddee30cb9857a91322831d0c4d67c21631103fdff52c9fb75b766ace7ca440"
+    },
+    {
+      "path": "lib/mediadrm/libdrmclearkeyplugin.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "3d04d3266c5286144141aae77cb33ffdb8e8c34183833edd5210889e82b7b5bd"
+    },
+    {
+      "path": "lib/mediadrm/libwvdrmengine.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "0970a4c66c1ee213d8a43a73a8e0760f59b5473c5105abf7c0075f3ff53ffbf0"
+    },
+    {
+      "path": "lib/omx/libOMX.Exynos.AVC.Decoder.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "daada4c7253ff59e694445777e7b9b22530d00d04d485bb7793d0ddbf4507b09"
+    },
+    {
+      "path": "lib/omx/libOMX.Exynos.AVC.Encoder.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "e5d41d4ed3b2a7a4634b2983a20879e579de0a5f2b1509b4abe9838701bfce49"
+    },
+    {
+      "path": "lib/omx/libOMX.Exynos.HEVC.Decoder.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "89b3bac0d45062b2f7addfd30f1ba454acc361384ff37cb3f3b16fd9f93fe498"
+    },
+    {
+      "path": "lib/omx/libOMX.Exynos.HEVC.Encoder.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "6cc1bce93a839f9069fd434557b800b1ef6fef426de9a260511c07968838db6c"
+    },
+    {
+      "path": "lib/omx/libOMX.Exynos.MPEG4.Decoder.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "d8d37143ade92aceffc2cda47ea2f52f880d974812b20b878312024792195f2c"
+    },
+    {
+      "path": "lib/omx/libOMX.Exynos.MPEG4.Encoder.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "dab1c5d6ab00e257282c3eb15e5b37f18bb93093c830273398ab1893c6187e20"
+    },
+    {
+      "path": "lib/omx/libOMX.Exynos.VP8.Decoder.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "2805153a6c58622ae11390180a3b09ded8ac3dd26bfc8632c41a81b9d62582db"
+    },
+    {
+      "path": "lib/omx/libOMX.Exynos.VP8.Encoder.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "91dc1a37d67fbfafdb99fca7a9a7e036f894092db1f8e24b9f8ffa2b0361b7bf"
+    },
+    {
+      "path": "lib/omx/libOMX.Exynos.VP9.Decoder.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "89a34d9b25f132925c79f8f33e3feb487eef5370ae67dbb629977130ddf98806"
+    },
+    {
+      "path": "lib/omx/libOMX.Exynos.VP9.Encoder.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "611a0ffd5aec06086054489a2798ca7203888db6656bc8d5564eb75502e85e62"
+    },
+    {
+      "path": "lib/omx/libOMX.Exynos.WMV.Decoder.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "541bc7ea5165b31f02b5d3b8db4bb4cce94342e748b1991bf073e9bbaf726182"
+    },
+    {
+      "path": "lib/sensors.bio.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "e872033bdfd494140c1c3efba80f0369fd86862eb124edb48e46516b1fe577aa"
+    },
+    {
+      "path": "lib/sensors.grip.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "dd17d31d0bd864a07d78116b06a1b3d743e00b0607e14257e85e6ed0d0d0b859"
+    },
+    {
+      "path": "lib/sensors.sensorhub.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "3600e4ad108e73b45ed292d23a488c404555253c01b1facc8c0f13eb99b60867"
+    },
+    {
+      "path": "lib/shared-file-region-aidl-cpp.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "8324bdf94302b1fdee4f6a82a8a6241849949a4ead9f27a250a673be5bf05a96"
+    },
+    {
+      "path": "lib/soundfx/libaudioeffectoffload.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "efba7a1bdd27e29a7be7a2552842a9fee9e9fa19c88a9fd4062fec803063707f"
+    },
+    {
+      "path": "lib/soundfx/libaudiopreprocessing.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "4118294e9555b4832802deb5e075ba1fd7acf0ad1c5ce097ddb7e891c001cc92"
+    },
+    {
+      "path": "lib/soundfx/libaudiosaplus_sec.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "0118835a2cf8128be53dc46f03af47b54f759d1327fafde77a087427c31a66bf"
+    },
+    {
+      "path": "lib/soundfx/libbundlewrapper.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "613efe2edd27409b138ac99e0a142228da4d743d8d509049f64df6dff4bb8df4"
+    },
+    {
+      "path": "lib/soundfx/libdownmix.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "3e522c83f6a276bd8d8b51c5760c6fa376e99c9888659ab65f6a594cd8845392"
+    },
+    {
+      "path": "lib/soundfx/libdynproc.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "2e22828ddb836ca0700a1aec9ecb49de2c14605305de98d0405cab05249ecd7d"
+    },
+    {
+      "path": "lib/soundfx/libeffectproxy.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "d005e8719fbb0445bddd3e562044e9864afb456c6e55cb27ac2bfd617db2abc4"
+    },
+    {
+      "path": "lib/soundfx/libhapticgenerator.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "1796c62758c992531f383d320455f8838edb12d386fb5f454feb0847a9c09901"
+    },
+    {
+      "path": "lib/soundfx/libldnhncr.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "0c7be34069762042e0d3d5b3bb9d1dcc0e30db33d05539f88453dfa2850e1941"
+    },
+    {
+      "path": "lib/soundfx/libmysound.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "09117dbaf217947941f69eecd1a3ad3fed7e833fd675fcf251b6305e08383631"
+    },
+    {
+      "path": "lib/soundfx/libmyspace.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "8c3cdee8a682300fa9cface1563760910ff640860486390ef6640d70288f7422"
+    },
+    {
+      "path": "lib/soundfx/libreverbwrapper.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "22b35bf3604410f95d57a756fea664b9e44f2ca95c8a683749f9dc537515d8dd"
+    },
+    {
+      "path": "lib/soundfx/libsamsungSoundbooster_plus.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "235468412c85de4ffdddb58f9c4aefbe01ccc284f6db3ef5040ec67e2dd0cf42"
+    },
+    {
+      "path": "lib/soundfx/libswdap.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "4e32f100e975d40434c97948d4587442294d3922445144d9ed4f3750ef25f4ec"
+    },
+    {
+      "path": "lib/soundfx/libswspatializer.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "b75b75b1fe3b49f1481235d97193a1a32d19e9ee77ffb98f37bb2b992906496e"
+    },
+    {
+      "path": "lib/soundfx/libvisualizer.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "94410398ffc91cf6378b00c8896cb1231d8e17294c4efd82c016ccdf670d4361"
+    },
+    {
+      "path": "lib/spatializer-aidl-cpp.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "8afef975d9ff93cae03476e2ee2c11457fd1c6c26507a8838adcbb3df097115f"
+    },
+    {
+      "path": "lib/vendor.samsung.hardware.audio@1.0.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "3bbfa3c1a43f19d7f294c3bd1ccc55f9a45a618c83c6ca72884e434349dc857a"
+    },
+    {
+      "path": "lib/vendor.samsung.hardware.biometrics.face-V2-ndk.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "50fa3fe72ca095d1b96b8a158a6198f6975150a71ab6fce9ab4afe205d7b2498"
+    },
+    {
+      "path": "lib/vendor.samsung.hardware.bluetooth.audio-V1-ndk.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "f3301320ea0083d5e2c5e0d526572dbfc79496aac37b62f4a0cbdea9f5ed733a"
+    },
+    {
+      "path": "lib/vendor.samsung.hardware.bluetooth.audio-impl.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "facb6b82ed0b430f6739511fee63ee07a4cbb208d7e0e59b41dadfd197e82578"
+    },
+    {
+      "path": "lib/vendor.samsung.hardware.camera.device@5.0-impl.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "9f748fbe75a843444f458b9e9838222fb86fcc576584b012607e9a5bad7ed02d"
+    },
+    {
+      "path": "lib/vendor.samsung.hardware.camera.device@5.0.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "a352b8f36a4f712f442a0d84f589284413155dd21c239f94bdc69901f67eeefb"
+    },
+    {
+      "path": "lib/vendor.samsung.hardware.camera.provider@4.0-legacy.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "bdc772a49a623946943f2af4c5323c70cacb51b7304927c922c6a50abbe9b36c"
+    },
+    {
+      "path": "lib/vendor.samsung.hardware.camera.provider@4.0.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "d725eeb701deacc854b8087e0ac9959898324a6be5ecc130d2d27c14899bd460"
+    },
+    {
+      "path": "lib/vendor.samsung.hardware.hqm@1.0.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "126aba5a5702836898e835eb2cf9846c03600f7af71e01ebc945be56fd529f82"
+    },
+    {
+      "path": "lib/vendor.samsung.hardware.security.drk@2.0.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "7818e421a959f36c35e9821a3f8b217917ab64fb68ee5af876a116f25cc2cfba"
+    },
+    {
+      "path": "lib/vendor.samsung_slsi.hardware.ExynosA2DPOffload@2.0.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "1d843cc7ad33c65d71ccac9af47862c84cf2d6d723e54f3ae1dc52607d83da80"
+    },
+    {
+      "path": "lib/vintf-codecsolution-V2-ndk.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "b1dabd94d6a4bdfa32f0cd6dcbf781d3cacff9cebfb8970d66a792b2892b1efa"
+    },
+    {
+      "path": "lib/vndk/libaudioroute.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "653e737afe5869728fcb5c39490b3bee59825636dc73cb1a97309ddee2f23b2b"
+    },
+    {
+      "path": "lib/vndk/libstagefright_omx_utils.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "05b05edc145e64462872c51864b8dc57398bbaf2825f00f3208064e20c62a8ce"
+    },
+    {
+      "path": "lib/vndk/libstagefright_xmlparser.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "8b46dbd56cf14e660d9687d60ee95fcf211155056b2c3642a8b29a14be6c4eb8"
+    },
+    {
+      "path": "lib/vndk/libtinyalsa.so",
+      "elf_class": 32,
+      "endian": "little",
+      "machine": 40,
+      "sha256": "67379b9239de0dfc57e978cdfb6ad560427ba1eee6e7f4319523f729a663d3d6"
+    },
+    {
+      "path": "lib64/android.frameworks.cameraservice.common@2.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "7f40c4d1851dc35468ded73d279044a023ee681407e89c883a36257a84daf5e3"
+    },
+    {
+      "path": "lib64/android.frameworks.cameraservice.device@2.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "520948bd9bbafca04015599374a2068540a712b37f5563a61456745daec6c6ad"
+    },
+    {
+      "path": "lib64/android.frameworks.cameraservice.device@2.1.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "263c52caacf893478953880493fb4df66525ab4dfb9c52882ebcb113219c2c42"
+    },
+    {
+      "path": "lib64/android.frameworks.cameraservice.service@2.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "b7d0a8ada179d1860eb2d0c529978de015d0eae2a7e54c7eaf6ae2332cc298ab"
+    },
+    {
+      "path": "lib64/android.frameworks.cameraservice.service@2.1.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "87ef4417502120187a006418d5f99bdc31d36ea8c67a559afee0c99de7700e3f"
+    },
+    {
+      "path": "lib64/android.frameworks.cameraservice.service@2.2.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "dff6d4fb29bf18c2ea45151f277001b0905929ef2892f598b8f562bdee5c7d2d"
+    },
+    {
+      "path": "lib64/android.frameworks.schedulerservice@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "3b42e9879cd1c21574459cc9a3f405180c2372fd927d90711b3fecd4a2073afb"
+    },
+    {
+      "path": "lib64/android.frameworks.sensorservice@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "5dd6e40111d4f1d878ae10158af77728a9ef8a943d261b3e77ed7ba4e538eb44"
+    },
+    {
+      "path": "lib64/android.hardware.audio.common-util.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "3d3a2afbecb6767e61d4cb4de0500946477dbb18e60551c44d2cfbee2fb52d3e"
+    },
+    {
+      "path": "lib64/android.hardware.audio.common@2.0-util.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "cd37dde9fe923d9413d8745ab408173e3b07415495fc0d457eb85845a8563d69"
+    },
+    {
+      "path": "lib64/android.hardware.audio.common@6.0-util.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "a6f10b1ac9114a78c45478125564f2c278a55d55faff10cb06b9442e7b682bbb"
+    },
+    {
+      "path": "lib64/android.hardware.audio.common@6.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "fcfc8362c089f99186ad620f4b64059adf56415836348b9f231d1a19c5ff4836"
+    },
+    {
+      "path": "lib64/android.hardware.audio.effect@2.0-util.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "44ac923873d6f3eddeef4c240cdc4d4f4ae9a927592784c805c3e4b7c75fa731"
+    },
+    {
+      "path": "lib64/android.hardware.audio.effect@2.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "b2585298726cba1b6134c054bd373a8ff828d81a56d9446bf3f0d97bdf79a32b"
+    },
+    {
+      "path": "lib64/android.hardware.audio.effect@6.0-util.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "2f1467732c0f116ee63c3fe7b922d253416fde9b7e171558ae9983172fefb409"
+    },
+    {
+      "path": "lib64/android.hardware.audio.effect@6.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "f40a31e55deb47044c98eba8b9cf47798019b45c4145ef11177655a18ce90cec"
+    },
+    {
+      "path": "lib64/android.hardware.audio@2.0-util.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "722e19f8c7efb6b420baac639e33579c2975f4ce2fdb091e12fca2bd507f229a"
+    },
+    {
+      "path": "lib64/android.hardware.audio@2.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "998fd6cb6367f9cf3361e895311af4c7ff469bdd78c08347ec82b2fa457f356b"
+    },
+    {
+      "path": "lib64/android.hardware.audio@6.0-util.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "da9f78523b0967158300a7bd8a583d759f69526410a9b8795c239191407e45ba"
+    },
+    {
+      "path": "lib64/android.hardware.audio@6.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "41b25621ef3b7a7bdfb66f27c5ee800990d9597dd2bda120aac379b7361cf3c5"
+    },
+    {
+      "path": "lib64/android.hardware.biometrics.common-V2-ndk.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "2a3dda58b2e4f97099fbe91845b8b8bce061af328591e5bc3140fd9a4a5f91d4"
+    },
+    {
+      "path": "lib64/android.hardware.biometrics.face-V2-ndk.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "a843bd88f59c38f64afd0b40179ef78db3311b2a82769bd5c488c17f65ed7176"
+    },
+    {
+      "path": "lib64/android.hardware.biometrics.fingerprint@2.1.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "63dfbd663a937c2bbbe1d8f0f1425adc57cdd004bcb90a5f315d4fb4a109c751"
+    },
+    {
+      "path": "lib64/android.hardware.bluetooth@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "4527be2f35825a9fde8d1796be8862e2b8148eeed9372649a7692b2e7057b487"
+    },
+    {
+      "path": "lib64/android.hardware.drm@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "75885330086634627be3c50a5b8dd71fbbbb08f02e0ed9e3030413c69db53cec"
+    },
+    {
+      "path": "lib64/android.hardware.drm@1.1.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "4532357b4c75a132f55144d8c1fc4d9f378cf163f2d21191e2de1ffc7af0c5d2"
+    },
+    {
+      "path": "lib64/android.hardware.drm@1.2.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "565e8b2ba3593dcb71997f1633b4d41a657faa12c035229bf4b161578e6c743a"
+    },
+    {
+      "path": "lib64/android.hardware.drm@1.3.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "2269faeea4ca399c324bbef77f4469691320f108a67429bdf48394a0f7a2953f"
+    },
+    {
+      "path": "lib64/android.hardware.drm@1.4.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "7eea940dfb689afcf8b730d786c2cf400b24ebf4bc6a9247b2f7611fd5d480c1"
+    },
+    {
+      "path": "lib64/android.hardware.gatekeeper@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "6bf24992159201aa41bf53f15f615fc9ff9d0ed13d013a7ad26976babfca5063"
+    },
+    {
+      "path": "lib64/android.hardware.gnss.measurement_corrections@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "476e68a84691b8a32eb4e1fe4e65578601518a3d5d93abc3cf75d18fa57f1655"
+    },
+    {
+      "path": "lib64/android.hardware.gnss.measurement_corrections@1.1.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "c6f8383e7a1710fb3dfc4864bf381ed3eab3e7d25d658f17c3f62e33859f706a"
+    },
+    {
+      "path": "lib64/android.hardware.gnss.visibility_control@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "a85ff07e02861b8ee0910ee39c933f230a3841669a1c6fc42fac372e16543842"
+    },
+    {
+      "path": "lib64/android.hardware.gnss@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "cc0b8c3d720694057041ff80d27d4482b80fdfef301ca945ca54ff6e06058954"
+    },
+    {
+      "path": "lib64/android.hardware.gnss@1.1.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "e07393d3d1f1594881ab02fccc74d7a9637596c88fdf7886cf0e30f35055333d"
+    },
+    {
+      "path": "lib64/android.hardware.gnss@2.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "0797fbf0ad5eb94f2f8a83449b2669c8608a644064323e36d2ab49960abcca24"
+    },
+    {
+      "path": "lib64/android.hardware.gnss@2.1.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "eed1ff41832de56450f64b25e5fb1d41810c14ace945e987bcf416e061e7919c"
+    },
+    {
+      "path": "lib64/android.hardware.graphics.composer@2.1-resources.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "fa1349906708be8bbec0008da77b915267949586e489e39a1f3d6dd034fa0084"
+    },
+    {
+      "path": "lib64/android.hardware.graphics.composer@2.1.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "5716beb3ba32fffab74dcc40191e8c6c3d708b5bdf0b73bc78aac82375a4a027"
+    },
+    {
+      "path": "lib64/android.hardware.graphics.composer@2.2-resources.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "1d58dfdbd4fab29a24253d7d6c9f9c223079a83a9a867366030d70be94430d58"
+    },
+    {
+      "path": "lib64/android.hardware.graphics.composer@2.2.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "78bcf932b40e2f15ba24a49eca0f537da5f0c7b9f677706ab3d0ad257520870e"
+    },
+    {
+      "path": "lib64/android.hardware.graphics.composer@2.3.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "388efe0f1b5cfca2cda30a5d09597ecb1611471f48f4864fd217b15e54403ec0"
+    },
+    {
+      "path": "lib64/android.hardware.graphics.composer@2.4.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "b874880f238b61630c062821d656cd8cf995930f913f05a07d21f45672777be2"
+    },
+    {
+      "path": "lib64/android.hardware.keymaster@3.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "79c66c36a2ca3758db917d5a7de2042c62fcddb72607ebcb82685004941d4326"
+    },
+    {
+      "path": "lib64/android.hardware.keymaster@4.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "ca1308c635c7071d76038dbd6fe456e5dfc12c3d3a7fdbaf37d34fff041cfbf9"
+    },
+    {
+      "path": "lib64/android.hardware.light-V1-ndk.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "e89ae104fd2bfbf0adf8eee871c2cad30474ba56c714137c7e0bd7253f42a97b"
+    },
+    {
+      "path": "lib64/android.hardware.media.c2@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "0b86dbbd2432985cd079087a47b39d23bf4a05a3ea68a61435872805995ced97"
+    },
+    {
+      "path": "lib64/android.hardware.media.c2@1.1.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "15e7826baaf1deb633d935aae48b2c079699717213a67a051b055f47b6aa5830"
+    },
+    {
+      "path": "lib64/android.hardware.media.c2@1.2.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "5d991e9206b0cc35ca639d2f8e135e4da51e5d408c06a9388a7bdea990e24e2b"
+    },
+    {
+      "path": "lib64/android.hardware.nfc@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "34bf607e843b247bf6307c06f08294ae1d6f6e06fb77aeb7b5d90e42ec11916f"
+    },
+    {
+      "path": "lib64/android.hardware.nfc@1.1.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "9f14d50c3d868fc6876bda00755e96852811acb00ea2c3a88f58770b9a327967"
+    },
+    {
+      "path": "lib64/android.hardware.nfc@1.2.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "5365d6c7487beff960af51a5f28efc8c8377e4154d60254ff2cc28fee3f769dd"
+    },
+    {
+      "path": "lib64/android.hardware.power-V2-ndk.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "b1bc3d29f6f19dddf369ce8069435d26ffec33fd1d8bc5d6365d4e559c60c0fb"
+    },
+    {
+      "path": "lib64/android.hardware.radio.config@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "7192ed89dc58898f5a54c17a12a111633fb65f307c65f8553e58346eaab40d10"
+    },
+    {
+      "path": "lib64/android.hardware.radio.config@1.1.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "f08ea20c4ed2a9e5acb95e0d0c31d4c0e61faf60cc137f404e8650a0098a1e87"
+    },
+    {
+      "path": "lib64/android.hardware.radio.config@1.2.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "94b30a382e93c41186e676be559f4a24f72aec737caca95f9a14e672447ff9d7"
+    },
+    {
+      "path": "lib64/android.hardware.radio.config@1.3.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "601245f0b76ad113e6b2d9a8b0de4352351f3446f26d7e213d40722b2514ee1b"
+    },
+    {
+      "path": "lib64/android.hardware.radio.deprecated@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "4b3a7ffd03d0e556aada0404059ae9c748f01e94024314e55d0ca98f1ff60cf7"
+    },
+    {
+      "path": "lib64/android.hardware.radio@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "0760726072773b45d016437174fd96fbe7f69a5997df8f551c69526e5bed7608"
+    },
+    {
+      "path": "lib64/android.hardware.radio@1.1.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "41aa1ec434165d8c0e6e504486490d2336c7e6231a890ddf67b78d3a6db44d59"
+    },
+    {
+      "path": "lib64/android.hardware.radio@1.2.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "574119a5a8a5e7bc0cf1019bbeee1f272500693c7314aa2961786be7c5e24424"
+    },
+    {
+      "path": "lib64/android.hardware.radio@1.3.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "b3fc6d4e1217f0707d98152a7466a6cec68b162de75f964026256a56ab361cc3"
+    },
+    {
+      "path": "lib64/android.hardware.radio@1.4.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "b07502f010e789b81e47961474a7c845a561a014b98af2861c63b5097e3d0d6b"
+    },
+    {
+      "path": "lib64/android.hardware.radio@1.5.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "4e1b3c026848951e38a966c43b492d4de2b37bb35431f43ba361559121e94397"
+    },
+    {
+      "path": "lib64/android.hardware.radio@1.6.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "8d491b0a8fa8e88bf73d201e2cedae96c06e48fc125121c1eaf194b3e6bec1d3"
+    },
+    {
+      "path": "lib64/android.hardware.security.keymint-V1-ndk.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "4580d65c0cec57bc8d95cf4643a54a9c3d588cd7f20e8eab628d9c249dbbad94"
+    },
+    {
+      "path": "lib64/android.hardware.sensors@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "300844a9fc5fc43b5eac83dfad5bbd31b9be3ad184d012ae5bfecc579868f2eb"
+    },
+    {
+      "path": "lib64/android.hardware.thermal@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "6a802921e384df90102db46375778238678fed9839968790ad868fa219933d8b"
+    },
+    {
+      "path": "lib64/android.hardware.thermal@2.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "9850016f3a6da0600a4e52d5b1c0364750b455261633e0c645cf16041f9896b6"
+    },
+    {
+      "path": "lib64/android.hardware.usb@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "4019d6189dfee058542dec0fad1ee57b5ee15c4e712627f4cf2c00a8d34c3461"
+    },
+    {
+      "path": "lib64/android.hardware.usb@1.1.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "d620ea17e42d4db85f248a4dfa2f41047f87a92790ecf552c609c477c6261251"
+    },
+    {
+      "path": "lib64/android.hardware.usb@1.2.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "9bb9bb009fc8a5c685ccf67bac1b08fd0d6f371e0e8bc0d97f043b4a6cf7fd40"
+    },
+    {
+      "path": "lib64/android.hardware.usb@1.3.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "88757c285b3bbf84f4d1c7702597e27644a9ac47ad4fa76bac3964172a25188a"
+    },
+    {
+      "path": "lib64/android.hardware.wifi.hostapd@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "ab6e0bb549f88e055a0b68850667529e242d087b201f15ed2680894e03df52be"
+    },
+    {
+      "path": "lib64/android.hardware.wifi.hostapd@1.1.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "d01b7acf6232203c31469c172717382477153f225e79c341a2caf136d2f7f7f2"
+    },
+    {
+      "path": "lib64/android.hardware.wifi.hostapd@1.2.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "26ff969077a1559e339b19afda064379a66563dd4e14b9a0daabfec64758d3fc"
+    },
+    {
+      "path": "lib64/android.hardware.wifi.supplicant@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "9298fd9c87aa96f2d05dc7c6ca35d59fad587dae863ac01408f8451e4b57113a"
+    },
+    {
+      "path": "lib64/android.hardware.wifi.supplicant@1.1.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "b36e6fa2e8f36a8ad5291842e15c280544397dea7273335190c89364375e04da"
+    },
+    {
+      "path": "lib64/android.hardware.wifi.supplicant@1.2.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "fa07b5277710f2501c83cab31e95af31d065e31f4cdaa1ae2795502a4fbf003f"
+    },
+    {
+      "path": "lib64/android.hardware.wifi.supplicant@1.3.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "b21f2bd9097514328d545c219d22533e8326b0af30fdb30289e47d39f054975c"
+    },
+    {
+      "path": "lib64/android.hardware.wifi.supplicant@1.4.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "9dd68b4814d93ebbb4c144caaa7b0b76b38b49aa419919e5591a5959a20970ad"
+    },
+    {
+      "path": "lib64/android.hardware.wifi@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "4cd4289230501ff3ee8060eae2865a4645cec6626f8a7b72c50c89f67bf3a571"
+    },
+    {
+      "path": "lib64/android.hardware.wifi@1.1.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "b622910c4299219a7e49e058548c3f84de0b6c0d4ce9c9eda161db4d97e96e94"
+    },
+    {
+      "path": "lib64/android.hardware.wifi@1.2.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "b4ae1e9b2b444b3c029e74f4a9eba6f6b4ed4d4a30f810f7b73aca67ad70f9be"
+    },
+    {
+      "path": "lib64/android.hardware.wifi@1.3.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "4194d67b7e23302d8492554f2ed1248e64dccb7de7274a6025924440fe24c8be"
+    },
+    {
+      "path": "lib64/android.hardware.wifi@1.4.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "4e61405e25dd6a5ff7f55a41befead747f87caec4d9461536fb64f5d8d733fc1"
+    },
+    {
+      "path": "lib64/android.hidl.allocator@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "6d2b4493ea82b64c5bcd9175a9764e6907c10e9f930d0fc499b1e291eaeb75df"
+    },
+    {
+      "path": "lib64/android.media.audio.common.types-V1-cpp.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "2e564880c8385500e0e10ef6accfe3bd68d3b57b8e8b80a2c184c25742d594c9"
+    },
+    {
+      "path": "lib64/android.system.keystore2-V1-ndk.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "c34625b151ad965a12f319559e579fd7a8defdda0bccd890c785b83d5c4f4a03"
+    },
+    {
+      "path": "lib64/android.system.wifi.keystore@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "a2092af1da0e77e9a9e72587d49809a95b643ab43f30919f2d1f280c6983908c"
+    },
+    {
+      "path": "lib64/audioclient-types-aidl-cpp.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "42fdd47c8b2286f38024bf671551f703ff2beea0e4620460aebacd292627cf83"
+    },
+    {
+      "path": "lib64/audiopolicy-types-aidl-cpp.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "4507af34965ab3c731d35ce3a0840757849e411f4e6e13c392abae6b368ca258"
+    },
+    {
+      "path": "lib64/egl/libGLES_mali.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "67f07575f92ea0aedb8522140a7ad08d3be201e3a07eaa5e42a7f7d751d9fac4"
+    },
+    {
+      "path": "lib64/framework-permission-aidl-cpp.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "add0ab6e0c6b65184f5e3f2587876a23ea89698eb32da733ed83fd015055d18b"
+    },
+    {
+      "path": "lib64/hw/android.hardware.audio.effect@2.0-impl.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "bbaf8c3018035ed0235bb6d8aa17133a2f368157b1e80a30d55ebca2e1b05b07"
+    },
+    {
+      "path": "lib64/hw/android.hardware.audio.effect@6.0-impl.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "5ac0a090933374034ee922f4bb90ce727ff7233f3758c385c9cec1c6a5932f7b"
+    },
+    {
+      "path": "lib64/hw/android.hardware.audio@2.0-impl.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "3604e99151967b8df174276b4830d3f6459e0fbe4c230c6984dc8c8a6aeea097"
+    },
+    {
+      "path": "lib64/hw/android.hardware.audio@6.0-impl.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "92be7470b65285d97c14e2c7a98a22601a341ce9a474e6c87f97ac480ad2c7b7"
+    },
+    {
+      "path": "lib64/hw/android.hardware.bluetooth@1.0-impl.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "fe928883a7f10adc8d096feb125009b1bf8719ce23f369f3c86483562dd41d01"
+    },
+    {
+      "path": "lib64/hw/android.hardware.gatekeeper@1.0-impl.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "45f10b5b8ec18b0a5f47aaaf71e46c0e744d53a547f6b561afbc9cddb0dc0a71"
+    },
+    {
+      "path": "lib64/hw/android.hardware.gnss@2.0-impl.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "e79cdbfaa3c3f3a0aca1b2828163669aacc3cdba28094bbbd52e9cff668b743b"
+    },
+    {
+      "path": "lib64/hw/android.hardware.graphics.allocator@2.0-impl.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "2de1bad96543407dba29e9e31407224e355559465b98a782712fa14b94c7f45a"
+    },
+    {
+      "path": "lib64/hw/android.hardware.graphics.mapper@2.0-impl.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "748b0a24e6225effd45d70495775c8d854fd1d998cbbb1f318f9250eb598fc6f"
+    },
+    {
+      "path": "lib64/hw/android.hardware.memtrack@1.0-impl.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "f5fe3ff0ff3e0f4bbd783146b61a33b52e98875881ac06798b637db2bffe852a"
+    },
+    {
+      "path": "lib64/hw/android.hardware.sensors@1.0-impl.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "00b4d3bf199d0ceb0774a4278ab66f88bf0ac31bcabb34e9bce03e1f490dc599"
+    },
+    {
+      "path": "lib64/hw/audio.bluetooth.default.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "70d5b30c0d2e2fd9b26fd959275821ae67b40cde79b160bd2d9be24cc6fbe905"
+    },
+    {
+      "path": "lib64/hw/audio.primary.default.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "4afd5e7c0cca3f9fadb38e6b7fdb5c722f3868f1dc47a1bdf524372cfc24f4ca"
+    },
+    {
+      "path": "lib64/hw/audio.r_submix.default.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "2ab0a469206cba54b8559f6ec593c98ea3d1b951ec61e170d1970766565a4e73"
+    },
+    {
+      "path": "lib64/hw/audio.sec_primary.default.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "878a821e8dae53660892a2e6dca74221c0323649eaa79d2fe342facd8ca1caf2"
+    },
+    {
+      "path": "lib64/hw/audio.usb.default.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "cfcfc59fc75ae0d46fac4a33e619a3a1b6d56a2c356b550334876efe9dedb1a4"
+    },
+    {
+      "path": "lib64/hw/camera.universal8895.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "b4b89840d9d3894d7955ceaf8e568c84d672a4ba4e8b2c94b31f294d42e640ba"
+    },
+    {
+      "path": "lib64/hw/camera.vendor.universal8895.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "fa42587d1cdeb8ec791944ddaa7ccafdaf307aac71dfc346bcf9792b2e3268e3"
+    },
+    {
+      "path": "lib64/hw/fingerprint.default.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "e27a0d160e3d46bb64bd16e5b8dfb17dea66efeadac33196557662c19c3284b1"
+    },
+    {
+      "path": "lib64/hw/gatekeeper.exynos8895.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "58d837ff0f1234158bc7ad620f994e9de97bc7ab2f3f319069159fd9e392cc0f"
+    },
+    {
+      "path": "lib64/hw/gps.default.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "ff1c6c7621721d728b1921fd54c599724025900473659c6b500097d4f36124f6"
+    },
+    {
+      "path": "lib64/hw/gralloc.default.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "52696946051f464db6b2674179956f5a8cac91b9811d01b19e721b85cb83cba8"
+    },
+    {
+      "path": "lib64/hw/gralloc.exynos8895.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "919bf9f118b3116fc8c403db8e1f863c64e0d3963ff2e74f158e5e2e584a7df7"
+    },
+    {
+      "path": "lib64/hw/hwcomposer.exynos8895.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "e2c206d6f96034682a3575bdf138eebacef12b97db85ca45b29f5bce5c56ea55"
+    },
+    {
+      "path": "lib64/hw/keystore.exynos8895.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "4224e9e686f9191ea8643ee0a8f744b986fe5b00a98c8741ca7e431f37afc774"
+    },
+    {
+      "path": "lib64/hw/keystore.mdfpp.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "68ca72e4ebd6678fbcc13c8c976e3d3991ea66b8b53c13d5ed1a98d210ee7f97"
+    },
+    {
+      "path": "lib64/hw/local_time.default.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "1189bd8d19c74b75fb83961a43eac23384d4298ef43c9d87ea6c50d838fc7917"
+    },
+    {
+      "path": "lib64/hw/memtrack.universal8895.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "6cdf1147f5c60e3d958ea2a9ca1d73bb78c00a55a42f5cdf3aa9d2d5bebd9c9c"
+    },
+    {
+      "path": "lib64/hw/power.default.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "ae40f0d5e4b8ef90a9a0e460f319054bbf2ab9c3dc7dc201d7f43e9dac7810fe"
+    },
+    {
+      "path": "lib64/hw/thermal.universal8895.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "9bf1b60a364f318bdd2995b9901b20c797ade265eab01861d4f274e93a3564bf"
+    },
+    {
+      "path": "lib64/hw/vendor.samsung.hardware.audio@1.0-impl.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "27755c8e1791327b97a88a16d5f181192d4927d88158d876df05aef56b6fa0cf"
+    },
+    {
+      "path": "lib64/hw/vendor.samsung.hardware.gnss@2.0-impl.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "29731da03eeef2fbd305797b475661ad91c7775398580f57a85fe3c5b10b02c2"
+    },
+    {
+      "path": "lib64/hw/vibrator.default.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "db7771df6b19dfb14a95a383ccc1db5a0773c3bb82182a3ad9a49d8486bde0e3"
+    },
+    {
+      "path": "lib64/libExynosOMX_Core.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "185c64a32d5a97c2be8b7fbf106a9d9e0af591c146036793ad536b29c12ec943"
+    },
+    {
+      "path": "lib64/libExynosOMX_Resourcemanager.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "39bc5c9bb2a5fcf7ab8eead967d7d048c62889b86c8a6949e62676108c446d47"
+    },
+    {
+      "path": "lib64/libFaceService.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "32f11e0b6fcc45fd1818538cfacd54c9ec46b262ff09bfad50d24d5c21bd2624"
+    },
+    {
+      "path": "lib64/libGrallocWrapper.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "7456392c9291c7ac3cb5d78836f62400d681f1d636d963db5b8f7d9c7a71be7d"
+    },
+    {
+      "path": "lib64/libIDDQD_core.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "29ee9acd0b08b2b07a60aa37359509f9e7598aa588e1a53776e934e45ab28cbf"
+    },
+    {
+      "path": "lib64/libIDDQD_interface.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "265e04da5d86888fc42d85db2d4f9da42a51ce60b9065c7951d394b26b7dd8cd"
+    },
+    {
+      "path": "lib64/libMcClient.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "7bf43b9e9f8974c044c0709406589b7eb2b4ccd4bfa89576af1330b7cd8d11e0"
+    },
+    {
+      "path": "lib64/libNfcProperties.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "01b35b32065acaabab395d7c75d11554308cb1296a750d0ba4d2f395ace77f4c"
+    },
+    {
+      "path": "lib64/libOpenCv.camera.samsung.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "c0125bf0d78216871a1123895f7b65bc4af1256a9896eb92ed094d579ea9be3b"
+    },
+    {
+      "path": "lib64/libSecC2ComponentStore.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "d2acb307f233b62d28c1caed06fb943fcae40182b1027a2c47f06a0c3bc84fab"
+    },
+    {
+      "path": "lib64/libSemDataProps.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "d6152de3813914570a3f55a9eb8d573ac83365143d6a21aee3ac1896867abcad"
+    },
+    {
+      "path": "lib64/libSemTelephonyProps.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "4adfc05bc1b52bad5942783bd786ebecd8e5dae1244ee253512f316f221424a4"
+    },
+    {
+      "path": "lib64/lib_SoundAlive_3DPosition_ver202.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "efd65a027d0b8b0374eea991798fa9ef1ce6c9bf8b925178fa359a98163c03b2"
+    },
+    {
+      "path": "lib64/lib_SoundAlive_AlbumArt_ver105.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "edacb502a11574cd0b0a35a62425e718acc4d4bfb9fc00208d5b74c31c248615"
+    },
+    {
+      "path": "lib64/lib_SoundAlive_play_plus_ver400.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "b256e75b70b6d214153a178617107559a4bf3329a06923e67c26b1664c6ac407"
+    },
+    {
+      "path": "lib64/lib_SoundBooster_ver810.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "65a4c3e7c82d215fcdb2bfb64366c93d2bce12dd8eb35fee14a2ba5bd0c69a64"
+    },
+    {
+      "path": "lib64/libacryl.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "0ca45e0704825bd9cad182349714c0dac6f08fcf9ab1a94a3aa2e202d03a3579"
+    },
+    {
+      "path": "lib64/libalsautils.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "6dcb1b9198bfbffe71f6b4706b0020848ebe2c8d7d589f001470fab5da08f988"
+    },
+    {
+      "path": "lib64/libaudioclient_aidl_conversion.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "beb97753717ce0e8530a0f7296005db7cd929748acb1bba517a3a97eb85bac49"
+    },
+    {
+      "path": "lib64/libaudiofoundation.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "a46207534e8ed805c9b666325bfb189d55bd4c249ed00f0ccada7464b433be6d"
+    },
+    {
+      "path": "lib64/libavservices_minijail.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "e139f90743d4368d142207f0988122d09f7854c814e545fdfdcf17f15a218db6"
+    },
+    {
+      "path": "lib64/libbauthserver.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "1c424f09f4de3a37ea05ebfe55ad1748cd08174e09751d9f503274d799cc2815"
+    },
+    {
+      "path": "lib64/libbauthtzcommon.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "7a1bfcd6af3ed5655c1a191eb495e27b1669189b79740fbcfb3d667e6928c363"
+    },
+    {
+      "path": "lib64/libbinderdebug.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "8d16507e0b945d0aec4e25b137e3027611fc3e32e46a60d213edf99c471cf1fc"
+    },
+    {
+      "path": "lib64/libbluetooth_audio_session_aidl.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "c660e6a1df199e32f6f5677da856d342c2964ead76a2e17831c8074d4e079a24"
+    },
+    {
+      "path": "lib64/libblurdetection.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "571d4c8170e86487e5e46cfa63692ba9b143fb383d75252df6f8d3c165d6a03d"
+    },
+    {
+      "path": "lib64/libblurdetection_interface.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "64c7bdeb3f7dd954a5acec6560e7da019a20bf52aff070a4b0006fd0070c885c"
+    },
+    {
+      "path": "lib64/libbt-vendor.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "4b5debb60bd5de01455f9932395bbe0c34495a3e7731d7ddd8d9267c173ee9bf"
+    },
+    {
+      "path": "lib64/libc++_shared.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "1b27c5ec6f0dba72ad91e59ecbd2cabeaa5cb58e6f9b1adb600ec3f60b837ded"
+    },
+    {
+      "path": "lib64/libcamera2ndk_vendor.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "2595176a223f180baff1851979a04fe2e6f374a2d002adce3f691d9c701ed32e"
+    },
+    {
+      "path": "lib64/libcodec2_hidl@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "9a832fb1800a24636ae2dc7c9d098ae943308e3dcc9af59fd39652c6a8d7d05f"
+    },
+    {
+      "path": "lib64/libcodec2_hidl@1.1.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "90357cd4acac2548af39fbf073d22ccd711de77512e0ab05b61ed3161e6d6d6c"
+    },
+    {
+      "path": "lib64/libcodec2_hidl@1.2.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "53b3a59c2c608c4bc08a0bbe6734e3f541511bedc740aeb222d6cf11e13b262e"
+    },
+    {
+      "path": "lib64/libcodec2_hidl_plugin.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "b851c7993345e61d74f21cfe97a7b4f58aad8c94c27e4a0f3228c017e6d76787"
+    },
+    {
+      "path": "lib64/libcodec2_sec_aacdec.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "3f9f3f3af09fd555be2b74a94705bf747de29cf3ce9dd2285e8a7c4209689c06"
+    },
+    {
+      "path": "lib64/libcodec2_sec_aacenc.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "b45fa4bffbe1cd9a5fa802fab140ace0704f7eadbd7395dad49fdd8306fb5e87"
+    },
+    {
+      "path": "lib64/libcodec2_sec_amrnbdec.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "cee2da48ea7fabaffca3ad14568ae284f4e4177c7645d1ac4d390052bf290dd1"
+    },
+    {
+      "path": "lib64/libcodec2_sec_amrwbdec.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "756f3170e7d1aefca6c060d7dc32771f00b46f8c8d7bd7faec54735ad297038a"
+    },
+    {
+      "path": "lib64/libcodec2_sec_apedec.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "f0bc052dcdbcc447211630d5c7430cab58b7fdd4899117cf880e1a65940be4bd"
+    },
+    {
+      "path": "lib64/libcodec2_sec_flacdec.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "a0ae6c3cacd1fa33611e064ba4d48056e8a590f4ba330a99a0e769b311156088"
+    },
+    {
+      "path": "lib64/libcodec2_sec_imadec.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "04c74c5897c96d148980676a21cda2ae886e0f496fd680e92e0804e526e6fb3f"
+    },
+    {
+      "path": "lib64/libcodec2_sec_mp3dec.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "704838543d604877c304f8cbea5ec949332b1442717f79e0dfe7bb1cddc3f9cc"
+    },
+    {
+      "path": "lib64/libcodec2_sec_mp43dec.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "85b67127b5a724ee441d5c067b4137edd93ab53c63bf261c4f9fb1294265b92e"
+    },
+    {
+      "path": "lib64/libcodec2_sec_mp4vdec.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "85dbda7ad2a296201744d7e50d0c1bc8966b8f45bc2749222902e586957c6130"
+    },
+    {
+      "path": "lib64/libcodec2_sec_soft_common.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "7255f652c8df927c8fab86c999caa803d7b26ac5bb3176134f60ff9af8087f97"
+    },
+    {
+      "path": "lib64/libcodec2_sec_vc1dec.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "5097ff8b809edfbdd84ab617bffd9b2d23920d337dd35f5c0274db4c58ad7035"
+    },
+    {
+      "path": "lib64/libcodec2_sec_wmadec.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "133e9835483585de3cadbc2226cd3fb925dbf65726f3f8ca0271ebcc79bf876e"
+    },
+    {
+      "path": "lib64/libcodec2_sec_wmv7dec.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "5df70ab5525c6d355169e8add66ffa7b26230dabd39c73dfe0e462547776da51"
+    },
+    {
+      "path": "lib64/libcodec2_sec_wmv8dec.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "19608ccd4dfcf6744ad41116ec4c3694bc56484a465e1e85dd35b6da15749ca9"
+    },
+    {
+      "path": "lib64/libcodec2_simple_component.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "afa71c59b40ca1353f728d210c31e6c97562fdcce968b5f3f0c8b042fdb04d18"
+    },
+    {
+      "path": "lib64/libcodec2_soft_ac4dec.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "192e846a71b7ca4506c7691bfb0d8cdfb7b396e9160a9bea37224e1e9c61e47d"
+    },
+    {
+      "path": "lib64/libcodec2_soft_common.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "88e6234642f943641f02798240b93070ab7a75db3b34bb15320c3fbcba58de1a"
+    },
+    {
+      "path": "lib64/libcodec2_soft_eac3dec.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "27631aaba0f0d66453b1c8b598d70441c11e56ff48aeaf593729daef10155571"
+    },
+    {
+      "path": "lib64/libcodec2_vndk.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "36db3ef92edc9e29b9f5a81ca630894359ff837c47ea21178a8acfc79b91453f"
+    },
+    {
+      "path": "lib64/libcppbor_external.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "b58e62ecd8276e339556e701e6c4fb61f857ef75567d084ebe6476b61be73c7a"
+    },
+    {
+      "path": "lib64/libcppcose_rkp.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "64df6a95613bbe90c5cd62f32922762d33f86e84d55a96d720ad5f83a8a56fb3"
+    },
+    {
+      "path": "lib64/libcsc.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "97d8d37c7ec806167993ed639bc0b4a6138500b93613d15b61eb3deb5560adff"
+    },
+    {
+      "path": "lib64/libdeccfg.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "31d0ab1ae644475e32b97f7a93e0e6f0ae7edcd46695cdc44a231c9319957820"
+    },
+    {
+      "path": "lib64/libdemangle.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "ed9e4d0b951417ebbd858073adc688aa8c85583796cb413076e46f37773ab544"
+    },
+    {
+      "path": "lib64/libdk_vnd_service_core.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "06775da2c6927f6f847ba9f4b2e939d9677be67c6f96f55c065640eac61de520"
+    },
+    {
+      "path": "lib64/libdsms_vendor.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "ece3b3f4078df762631188c093ca35cc3dfa78cc32e891ec8b07ed58e9ef9ed6"
+    },
+    {
+      "path": "lib64/libeffects.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "08492ddecffb0aeed631ca9b4ac1589e3b63d66945336e034f9779b759944f58"
+    },
+    {
+      "path": "lib64/libeffectsconfig.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "47074d75f8b92a239d48dd0930773f648cb6c2d6f77be2357bbdf29d9056daa9"
+    },
+    {
+      "path": "lib64/libegis_fp_normal_sensor_test.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "5fcbd6b4b23435f36b1155673283b3000fcf5c696bc23e31a6510c2ea5329ba4"
+    },
+    {
+      "path": "lib64/libengmode15.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "c06cb7adf0f24fa8108157b35d270e34810be9ec937cab82a86696ed42512937"
+    },
+    {
+      "path": "lib64/libengmode2lite.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "51186593f00212d889640a4ebcc0efe58176cdb2bff78faedb05ed0a2e3b313d"
+    },
+    {
+      "path": "lib64/libengmode_client.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "b86204f3bafe4a22bf30f8bcec985e3c9291672bd00f33488fb53e9663da9fb7"
+    },
+    {
+      "path": "lib64/libengmode_server.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "7a24143e621354182e5edecd2ab405cb06f696ae2e7799dab222a405026d16eb"
+    },
+    {
+      "path": "lib64/libengmode_tlc.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "46881a6f3547a000d4450a2e3891779b6e674295bc79a91001fb852d46f4e62c"
+    },
+    {
+      "path": "lib64/libepicoperator.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "3b225b57e31d3983f84b2e91e2ee4a87aa77d35a041f6bde36b27fec480d7699"
+    },
+    {
+      "path": "lib64/libexynoscamera.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "9dab2b37394c06b72dca6c421b76b98520078e72b3ebd6c16aac058d1af1b7b4"
+    },
+    {
+      "path": "lib64/libexynoscamera3.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "44a83aa0a606ae259ab0e9e416c7b14ed996138159f455b3d1b658fc6c2c6fc5"
+    },
+    {
+      "path": "lib64/libexynosdisplay.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "da0040555cdce04b2c66de50ee3548f49d130c63952205d725c38bd6569ca295"
+    },
+    {
+      "path": "lib64/libexynosgscaler.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "7bdce257063fc330d36418d83d5fee41d1e400c49482e96ec0d57f5d05f49326"
+    },
+    {
+      "path": "lib64/libexynosscaler.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "8e8f9e176e4c110a16be77df7a4ec8c862c5ffedd80a1616d787cd454238e823"
+    },
+    {
+      "path": "lib64/libexynosutils.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "d4ea2030d8e9be46324d6cf608b52bde0d6289f4502aea261a3860cf0fbd8b0c"
+    },
+    {
+      "path": "lib64/libexynosv4l2.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "711b78e66e0eedc40f2205dfd8e3ebfe5c54ee488e24eeeb49b331ed1460e67e"
+    },
+    {
+      "path": "lib64/libfidoauthnr_v2.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "0023330820b136d5af30a567c5e3803651fe387c6bba405cda651af53ac7d565"
+    },
+    {
+      "path": "lib64/libflicker.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "bbe2efe32dc72c8cecb4a01f45528383c1138d22266b7c8a9fb60c02fbc25ce1"
+    },
+    {
+      "path": "lib64/libfloatingfeature.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "e82947d3e6b59a2f7fd836d06aa55e8ab723ccdd7e8d1cb4916dd1cd6438fa6b"
+    },
+    {
+      "path": "lib64/libfocuspeaking.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "52d3333d4fff2166f4f6f3dbc4de053755826778734a6a9068ca31c03795317d"
+    },
+    {
+      "path": "lib64/libfocuspeaking_interface.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "024d404a6d37a6f497085a82978c886652951b154e3edb3be024481ca340ca1d"
+    },
+    {
+      "path": "lib64/libgf_in_system_lib.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "34eb393e925dee13f778205cc9eca3ce83ee6c24f75da1881c985b7d8439aa5b"
+    },
+    {
+      "path": "lib64/libgui_vendor.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "3fffd27d6f917d5292f44b6963c633d45f29bd45fbf740909f30430f467d5287"
+    },
+    {
+      "path": "lib64/libhal.wsm.samsung.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "5d30c5bc387688a9a59324df525cb926c0024f50667738bacde50bfd80443df7"
+    },
+    {
+      "path": "lib64/libhidltransport.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "6a074398910157924dbb3fb421aacd2c59d4195f17a2de00b7dde5911c57b7c5"
+    },
+    {
+      "path": "lib64/libhifills_interface.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "31031759ac40bb98fea15147b2aaeabe6c3d486d6b9187fab73fed002948e660"
+    },
+    {
+      "path": "lib64/libhifistill.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "beba9e24fc4623478b76f563f4f58e4d82b603694f3b39f1e1e717b08b5762c7"
+    },
+    {
+      "path": "lib64/libhifistill_tuning.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "e4cb27ab939b189b09ed1336c4e78e4197b0b88958a660cf7ba3503df4d109dc"
+    },
+    {
+      "path": "lib64/libhqm_hwparam.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "e0fb9d851fef85f03cec541c54b83c45442b032b8067f048f8b8d5ed5a5559fe"
+    },
+    {
+      "path": "lib64/libhwbinder.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "b8d161e1008f7e9c7840d8c6be1b6581f38064f9de1c0f047d1c605a0104bc4d"
+    },
+    {
+      "path": "lib64/libhwc2on1adapter.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "bc9f6a3c8adc64cb24deb6900b491b817648c60d65c076f491124d457b42d1a9"
+    },
+    {
+      "path": "lib64/libhwc2onfbadapter.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "2366e78532d80fc72a37031c7cd08028eecb961c4c6171c734b6f67a7497e8c0"
+    },
+    {
+      "path": "lib64/libhwjpeg.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "04a212b9db15e08ec2619744cedcefbdff50b8676a9b95c4617add2a94f31d2d"
+    },
+    {
+      "path": "lib64/libhwminijail.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "9eda3ee21439a5776d84267b2e803bd4f91c2ade8d504ac3e297f263b86a8e64"
+    },
+    {
+      "path": "lib64/libhyper.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "5798b0d2e7e262a3d3fa4b3e336d29dff7fa946b55cd54603b8cbe2188840393"
+    },
+    {
+      "path": "lib64/libhypervintf.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "3bae2276b7a5177918eb6ec6c8064da2e7f2650ba473769d45f00c261943065e"
+    },
+    {
+      "path": "lib64/libion_exynos.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "752c1a6c7093874bfa04ced6c9dac4d19bdd859b82669cbd29b08f1a5345b713"
+    },
+    {
+      "path": "lib64/libiva_android_hal.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "bd0d96dd8844fa3854fef3b07ef8ab40556411e73405bb511b35e39d8a1179d7"
+    },
+    {
+      "path": "lib64/libkeymaster4.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "0b06e75e93d88b50c32dce5e9f07e3be02bf7f19aa5e066a37285cf3e9728d55"
+    },
+    {
+      "path": "lib64/libkeymaster4support.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "c2bd9cdbc4b79e59689c9ebe96ba8e93e3e06d362104df2b5a0e21d2edbc9512"
+    },
+    {
+      "path": "lib64/libkeymaster_helper.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "a111c6a2abf6dc0de98a9680e0f6af723dcd86c0ff1da0f521348d29f38dcb33"
+    },
+    {
+      "path": "lib64/libkeymaster_mdfpp.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "02a4c9d25e58f59f366eb988386486ea379cfbff8c1ce00d665621b784829dde"
+    },
+    {
+      "path": "lib64/libkeymaster_messages.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "43ebcd85662e664da1e47b2ca57fc9edbc57085dfd2cbb5ee4aaa949f54e68df"
+    },
+    {
+      "path": "lib64/libkeymaster_portable.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "f4a2fe925a0c2069944d39da66364ebd20fb707bdbceed4b3ab2cb723be000fa"
+    },
+    {
+      "path": "lib64/libkeystore-engine-wifi-hidl.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "74d07fabff40fc143a33aa229cc93f793c18a292827155ca246a21ac0d47f480"
+    },
+    {
+      "path": "lib64/libkeystore-wifi-hidl.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "9785101fc019894189238c7a0bb98242a26a0b4aa1c6e76aac7f2813038b2b81"
+    },
+    {
+      "path": "lib64/libmediautils_vendor.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "60c679fe6f1e37654ba0753eeea7f777cea07cca1e8645152af81c1a95655daa"
+    },
+    {
+      "path": "lib64/libmemunreachable.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "3637b405f4a433d468b64fbb8d71c60409e3bc3e464a623dd0f8e4511da35969"
+    },
+    {
+      "path": "lib64/libnbaio_mono.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "9794ffb873c2d343a7db0425ca140555c792e79f9475adc1065d4c9fc425f67c"
+    },
+    {
+      "path": "lib64/libopenvx.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "48e421fcb8f5ee69a3dca2c055c40e441268c39337732fef98e4defcd4a8b101"
+    },
+    {
+      "path": "lib64/libprofileparamstorage.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "e57a599a12cbc4ca7858c8638b855e35365c6dc0ff4768dd8475bb26e80e7776"
+    },
+    {
+      "path": "lib64/libprotobuf-cpp-full-3.9.1.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "33fdcec4a5109644db43c3c4e92cc47ce750b15b5bb6c94dc6f41a37a8efaa1d"
+    },
+    {
+      "path": "lib64/libprotobuf-cpp-lite-3.9.1.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "36e6df90c6a9545c7e784cb0d86db694fe3de35fcd43b3ae33fe98bf8bdf824c"
+    },
+    {
+      "path": "lib64/libpuresoftkeymasterdevice.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "523b905d8fb52e0aa0bce74d5ec343e0f29938986c3da9492ab449fc6426da1b"
+    },
+    {
+      "path": "lib64/libqfp_sensortest.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "f599cead7c5a966cc1cb592265e921c9dd3118e784a1ecd29cf21722b2e91cd3"
+    },
+    {
+      "path": "lib64/libril_sem.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "481ae8f5a365ff9cd6b973da05aeee6a84caf77c26be487bcae90aeda6eb717c"
+    },
+    {
+      "path": "lib64/librilutils.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "a6a33598519b8bda98307a9a88454c5547f28bda7fdd6b6e9784f972b8f19c83"
+    },
+    {
+      "path": "lib64/libsavsac.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "854c325e7ec1118f96afe33047cfd16732292b07ce697b2137dd34bec95eb08c"
+    },
+    {
+      "path": "lib64/libsavscmn.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "86ea1e169c09ec7ed1e6d5168de21b149f90ea95022c5d8b221ccad5209e52c8"
+    },
+    {
+      "path": "lib64/libsavsvc.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "7a46d80b91fb36c199fb1c6ac45e1fa34b68025bbeb6cf1c57569f851c634465"
+    },
+    {
+      "path": "lib64/libscore.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "d2d5cb636ed805c8df172c7e508a734b0c947339697a38977c94bb11a4e12f40"
+    },
+    {
+      "path": "lib64/libsec-ril.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "adfccd298328030e6077de5dea3bc05bfaf605dd350ed74f966c54e11e7c503b"
+    },
+    {
+      "path": "lib64/libsec_skpmHalTlc.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "ae471c86e1349fbfe9a2c68d7724f71b76a9c38ec4c1d511596c230fc1f008a5"
+    },
+    {
+      "path": "lib64/libsecaudiocoreutils.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "664d16360a3f1dd1f36c68ece3861ec3b159b543ef3931854e71f480fbc415c4"
+    },
+    {
+      "path": "lib64/libsecaudioinfo.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "b218577092eb394a35a0d3a79d3bc5430065bbafe85b1a8ed55343dba25ea705"
+    },
+    {
+      "path": "lib64/libsecfr_engine.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "f243f8194805bfd7eb04d24c7c18e4483502bbda76e798e31ce13089d9c9335b"
+    },
+    {
+      "path": "lib64/libsecfr_model.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "7b0937f5ab01873ccdd17b1539676a5a87f56f40ab3a9887235487701bd5bfaf"
+    },
+    {
+      "path": "lib64/libsecnativefeature.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "5acd0c8a94e5f508fd4c3742c6e17bafeb46dc2f8b463e63f6ce723b337bbac5"
+    },
+    {
+      "path": "lib64/libsecril-client.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "b2468c8281d37f8eeb94a1c6790b5b6c51077103a50464d088a5f75e142a43d6"
+    },
+    {
+      "path": "lib64/libsehbluetooth_audio_session_aidl.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "1ce268adf33d2678639acf2d6479e9afa7d1209ea0cd4f973d8dac48740c50fd"
+    },
+    {
+      "path": "lib64/libsemnativecarrierfeature.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "92399a913ef5f03e9f59b08e81d0b6dffb05309f65c2e7272fc3a1b721aae123"
+    },
+    {
+      "path": "lib64/libsensorlistener.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "148dfec63c183a3cd72aa441a8d5c81ff38ffeb9c2fcdda82cfddf6c2ff4503a"
+    },
+    {
+      "path": "lib64/libsensorndkbridge.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "18c590e588c363526955c74f586e92bf22b85498fe4f9b7d546e60bbee40f5ca"
+    },
+    {
+      "path": "lib64/libsfplugin_ccodec_utils.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "f4a255cac11fbe9dcfc0db06225204211a23b3868d9aba157766d814654c7546"
+    },
+    {
+      "path": "lib64/libshim_camera.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "3d08695cb5ca5bcd56450bf5df9b0dcc7301d1735160834ed211ee746658ac21"
+    },
+    {
+      "path": "lib64/libshmemcompat.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "bb6ecbeadf65a795b65a30d75db8fe90f4bf382a5f30659336f004b567f46640"
+    },
+    {
+      "path": "lib64/libshmemutil.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "c492d002d26952b82c3b1520642675d2c3a57097ac6dd56ce63871cb5be37ed1"
+    },
+    {
+      "path": "lib64/libsmartfocus_interface.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "dfa1674456f8f9b9ed2b3d94ea99a3260f48532820d52efe740ff8ea65b73d91"
+    },
+    {
+      "path": "lib64/libsmartfocusengine.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "1984e357cb17bbe33808336d883d607625c9f08b1a1f6aa52aa6291b9e3ba9a5"
+    },
+    {
+      "path": "lib64/libsnaace.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "0bb28e78c926b0915ad8970b7ddd3747726a31d05ff5fea045b37f688dd6d308"
+    },
+    {
+      "path": "lib64/libsnamrnb.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "ca4e7fd988c456ad670261d6503622ba8f70b5d86b41af9090be3e33318a2e39"
+    },
+    {
+      "path": "lib64/libsnamrwb.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "091df3a5e6e06bc9b659d9f47b59030f22e8ffd58c2d1d0590dec98e8af6777e"
+    },
+    {
+      "path": "lib64/libsnap_compute.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "24e7cd999a6689a2ca9f90896319f3b13dd361727b168cb76bb4a318e55e26c5"
+    },
+    {
+      "path": "lib64/libsnap_compute_wrapper.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "499c68de8530dfad48b9014746b1795b566b5fccf32540569200001e0d6c3b97"
+    },
+    {
+      "path": "lib64/libsnap_vndk.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "a0fad2c519d2f31cc32c5a0bae1273323d8ff3bddabbbb3f0081f6c3d7da43d0"
+    },
+    {
+      "path": "lib64/libsnaplite_native.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "1d7b16d932b589de7fe87d993ac2ed877b4f83b25fcc440757820f366962953f"
+    },
+    {
+      "path": "lib64/libsnaplite_wrapper.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "62b45667f2f92ca3e7682b1f1137681d12e9b41d47d16ffedd39355580b2d026"
+    },
+    {
+      "path": "lib64/libsoft_attestation_cert.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "9678cce7ec0e9504b9866452ede46f298d7a4fd00dd66341f4e0466e62672500"
+    },
+    {
+      "path": "lib64/libsomxcmn.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "cd7935896d0e1bea8fa99f64d7788d8a5354e05a9a83bd95ee36659c432f4f35"
+    },
+    {
+      "path": "lib64/libspatializerparamstorage.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "aad35c101f0d8d62e33b14ab2d9f97f387f771a0d2bf9e0f0c66fc850884e853"
+    },
+    {
+      "path": "lib64/libspeakercalibration.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "9a414d992e607e4871301de8de2301c039d56e49b9138e769b15d29d48f18e20"
+    },
+    {
+      "path": "lib64/libstagefright_bufferpool@2.0.1.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "7457c975fd751b9a6a0285df23c4983e5bd45fab23e5e78bd5597706155ff6de"
+    },
+    {
+      "path": "lib64/libstagefright_flacdec.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "2e181bf77c804c4f41c2b438b40803add187b015ca8e87c84429993a30a1d689"
+    },
+    {
+      "path": "lib64/libstagefright_foundation_vendor.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "375a308ae6fbe1760c71c452607cf5f9926f32dbf18bd742e19620b7093cbee4"
+    },
+    {
+      "path": "lib64/libstagefrighthw.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "c597b88aa503cedd5f3055be00d768c8ac1f091c41fa160309e13575ebdab392"
+    },
+    {
+      "path": "lib64/libstdc++_vendor.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "4ae0795063b6f8eb638b25ebe609c58b7be13b5848ff0dac3ebbeff548f4f65e"
+    },
+    {
+      "path": "lib64/libstork_shared.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "26f16e71cdc4e14c7808b160728c6c00f825d7600c5fbb4262b5c49f50380149"
+    },
+    {
+      "path": "lib64/libsynaFpSensorTestNwd.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "4d4721d7370229b7cda0edb93eaa337a63c9be103d2c507b5e6fab3ff8903993"
+    },
+    {
+      "path": "lib64/libtvm_runtime.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "39f78becef059f49a2f3ff1f9e8c4efeceaef82f6ffa997e4b54a5cbe6a65b63"
+    },
+    {
+      "path": "lib64/libtvm_wrapper.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "bc48be67e2177a17127582caa44523c6ffbe1d6d727477226587ad9590a0f52a"
+    },
+    {
+      "path": "lib64/libucsengine.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "72a1f4f4d111f8b5111b9cdee7ffe046d211e431974ce4b9d37c665f975d0eca"
+    },
+    {
+      "path": "lib64/libuniapi.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "51e522f9e50df867ca52d63f64c34bdea2f6e0977400ef94f2a01a1c849464eb"
+    },
+    {
+      "path": "lib64/libuniplugin.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "716271b447619d0c3ec53bc65e6c6005998cbadbb0255e9f7720885bd47b3903"
+    },
+    {
+      "path": "lib64/libutils-v32.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "4e79345702a63bd6ccfab277028060d8cfc11fc9bcfdf85629b4b59a82b1a009"
+    },
+    {
+      "path": "lib64/libvdis_core.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "ee3c2d4b6d4893e004d401aca5006aa6b2e11a0e53398d025a9f5ee13ed4c051"
+    },
+    {
+      "path": "lib64/libvdis_interface.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "d8fd7470c7760d526fd5dad1edb5624aa99c8460f63d24835161afd80b0d8d60"
+    },
+    {
+      "path": "lib64/libvibrator.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "e8f37d0aa2f2d6f2659ea77ebc0347554213d5362f1bb6ddd3eb048b9a747a48"
+    },
+    {
+      "path": "lib64/libvkmanager_vendor.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "0377e0f65f6ea5019602c90a7ece91882bc6ca507bd5375764eb88428e7e7627"
+    },
+    {
+      "path": "lib64/libvxu.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "2c613166f62cf430d3303613f6bbf422a181b0177fe8a3f052ab241dd13f01d9"
+    },
+    {
+      "path": "lib64/libwifi-hal.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "da89f53dbd5c454f6a83c95b607176fa398f4b93d16a5aef3063fb66f982c4ac"
+    },
+    {
+      "path": "lib64/libwpa_client.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "9d7f505489f96b2780e7e2cd58f2f54ad06c79a0962c20cf4a69167513e589e9"
+    },
+    {
+      "path": "lib64/libwrappergps.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "d36e8fcedc6de56f7b99ac3c92dcca53f56755f9e2d39ae22c870a7768a16964"
+    },
+    {
+      "path": "lib64/libwsmd_functions.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "1d4cce484213271d9e93ae3178666e43d5a45a2b571556187d949ee8bf49af28"
+    },
+    {
+      "path": "lib64/libz_stable.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "fbf7931d6a80a0e17e6cc9838862f5ccdb6811701d59eeb755210e5b8a55530c"
+    },
+    {
+      "path": "lib64/mediacas/libclearkeycasplugin.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "0e8fb78cebad5fc22e27e218defc464ff9f1cbc250130e55058092e8adf8f158"
+    },
+    {
+      "path": "lib64/mediadrm/libdrmclearkeyplugin.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "6f855aaeb46c3a39bdfbd490ad2b4ebb10296567763cb484bfe358a18b51494d"
+    },
+    {
+      "path": "lib64/nfc_nci_sec.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "ef3862fc694571cec0425dd48bfa1c963659076329b1f05c868b119257ae0ef6"
+    },
+    {
+      "path": "lib64/omx/libOMX.Exynos.AVC.Decoder.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "7a12f7aa8d1c9aadcd510c8b7e54f2cf685449bb1a71a07017dadd5469156465"
+    },
+    {
+      "path": "lib64/omx/libOMX.Exynos.AVC.Encoder.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "4d6fd64f6c7a04d1b7dc99d958a5ffa159108a2a8e01913c43edef7692a395ca"
+    },
+    {
+      "path": "lib64/omx/libOMX.Exynos.HEVC.Decoder.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "5d24df92a893c960195430a5805a01609cbb6186a89251a61e4c055edf56d413"
+    },
+    {
+      "path": "lib64/omx/libOMX.Exynos.HEVC.Encoder.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "ba490ee87af1cf6964b45ec784955e5d8dcdccca0a79e72c1b255130785b234f"
+    },
+    {
+      "path": "lib64/omx/libOMX.Exynos.MPEG4.Decoder.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "864c4ef9f6bdcdbbe0c49937980a25de320257079ba211ffa385c6903e44c680"
+    },
+    {
+      "path": "lib64/omx/libOMX.Exynos.MPEG4.Encoder.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "0c303f159a154c3abf5003179a057d6c742dcde1a0fd1a7ce7682ad3392759f2"
+    },
+    {
+      "path": "lib64/omx/libOMX.Exynos.VP8.Decoder.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "94343493a93f2ed4656a37b458eee6db148d64bf84259173cfcaf8ace98996cc"
+    },
+    {
+      "path": "lib64/omx/libOMX.Exynos.VP8.Encoder.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "7ba6d8be9422955f47dd4ff53a3301aa3aa9dca685a5bb727f3ba20885f377c6"
+    },
+    {
+      "path": "lib64/omx/libOMX.Exynos.VP9.Decoder.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "4d121a255ee39be43025b5bf7d08be4787243223fbbf1b5da58d5384455dce89"
+    },
+    {
+      "path": "lib64/omx/libOMX.Exynos.VP9.Encoder.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "e7385c1a9ee93a670e2fd420b5ecd1b32c0a9be06abda91077b0be9d1650469b"
+    },
+    {
+      "path": "lib64/omx/libOMX.Exynos.WMV.Decoder.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "3c5676f3e4c71dfe6092f3bdc85c0bf69718778b37e6b7bd92a28d2ac7683b0b"
+    },
+    {
+      "path": "lib64/sensors.bio.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "743153d230ff547e23ca2b94a68d2178c50a4c66f63129e4e171a6eaf81dff72"
+    },
+    {
+      "path": "lib64/sensors.grip.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "7d52c12741344f51a53594cfd57ced731aa75fa542249a1496271ad07dc9f303"
+    },
+    {
+      "path": "lib64/sensors.sensorhub.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "42eb5b3602f0423632c3090cb04ca6ba5660807570726aada101de642c982cd9"
+    },
+    {
+      "path": "lib64/shared-file-region-aidl-cpp.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "6990d070dcbe864cd5766b55446db9105cdccbe8ae8562193505a84e9c58ca7f"
+    },
+    {
+      "path": "lib64/soundfx/libaudioeffectoffload.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "4ced9f50616e65f120696a207836b183990715f95fcae8a335dafa99ca20b1c7"
+    },
+    {
+      "path": "lib64/soundfx/libaudiopreprocessing.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "2ee3748ee7b910c8895909097e24d960135b6cb0b4e1486f1fc45c4ab9e1ac2a"
+    },
+    {
+      "path": "lib64/soundfx/libaudiosaplus_sec.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "b7244390d5177ac3a75f72ceeef417d313c24935e7e5f12f3b2f55686925a5fa"
+    },
+    {
+      "path": "lib64/soundfx/libbundlewrapper.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "0399891c73ba67a8fe0d49912c2ffd7547c459de8f7f752a1135c9a3ea44d82f"
+    },
+    {
+      "path": "lib64/soundfx/libdownmix.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "001facce0be7ff5b8f2dd94e626cba20eb7ebda409c26efba11542a9e5f714be"
+    },
+    {
+      "path": "lib64/soundfx/libdynproc.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "d182fcc27fcfe5ee0850570718ead795091822bd6490f42d9ea8f5c9ff8a4b42"
+    },
+    {
+      "path": "lib64/soundfx/libeffectproxy.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "651d62925c3daef6da40b832e6fcfa7f71d9924c8af5afd77b11437873c7c369"
+    },
+    {
+      "path": "lib64/soundfx/libhapticgenerator.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "d6a24637eae18ab3a2ae3f07e40ce7abc74f2f2a8a968219855b91adf23b4fed"
+    },
+    {
+      "path": "lib64/soundfx/libldnhncr.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "251d6469ef128fa3af1d4a088f1f00420b63eb1b494b162038b96cc1e9c77665"
+    },
+    {
+      "path": "lib64/soundfx/libmysound.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "1c76feb0f691e95040062502959f956de386b51fafeb0fc10bad363bf7c4fa4a"
+    },
+    {
+      "path": "lib64/soundfx/libmyspace.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "929ce7bc7a441fe76c4c20fc6e36eb9609c236c16d42ea3ce98341c9de34e6ca"
+    },
+    {
+      "path": "lib64/soundfx/libreverbwrapper.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "b1aaccffaeb47ad5378549f894cdf5796010d31ea7409bb0a51873d5ef1f4190"
+    },
+    {
+      "path": "lib64/soundfx/libsamsungSoundbooster_plus.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "b73fa17c06a64a0e7785fbc724be2530f586052e72c856e829dff7de474a8bac"
+    },
+    {
+      "path": "lib64/soundfx/libswdap.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "2cb79cce6bb4d2edbd63d15cf6b6126ca544fa477059f1719980aac391c8ebc8"
+    },
+    {
+      "path": "lib64/soundfx/libswspatializer.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "eadf5a6b76228570f8edbbedd477c6497ba33fc061e0a04446f6a87c98b79565"
+    },
+    {
+      "path": "lib64/soundfx/libvisualizer.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "c83f203173d50b9204b5f51b24459ddd46aea1aa6d49e6b912bf5b8b4a97adde"
+    },
+    {
+      "path": "lib64/spatializer-aidl-cpp.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "f8afae633ad88a807cee7051c5e1ccd8bf8a611652457c593af9c52a6aca428e"
+    },
+    {
+      "path": "lib64/vendor.samsung.frameworks.security.dsms@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "64a957245ba2f592d90d3976abf4dc6d72de1933bc05108fe109c82b8c4ec2ba"
+    },
+    {
+      "path": "lib64/vendor.samsung.frameworks.security.ucm.crypto@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "59402fc90ab76f58dad420144f2ec951642f4b083057245fc92297537d6dcaea"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.audio@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "cb7ebcf508484606dbbe5fba8be6ccbc8452848b32b1910bfcc540313e20f490"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.authfw@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "4d2a3f082d67009c6bcec59290035dd8fcd267a459602a033093ba939739360a"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.biometrics.face-V2-ndk.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "bb0ca63b67f55ee69f90834b7614abfadf5b3788713e24e0ae10e4b57db883eb"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.biometrics.fingerprint@3.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "1d0dac062ba9da53957d45ec8cb154c26b5fe0e03a8611bfccbd64572807c405"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.bluetooth.audio-V1-ndk.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "461d91eb5aaeee20447319ca59fb5478269ad5b13a69b3d33da1712c4abee8dd"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.bluetooth.audio-impl.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "a3ed57f559010e96c78aeb2233b98b403636d454ae0a3964750389ebf24e2eac"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.bluetooth@2.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "08adba30433423d0e24497246493dbd3e462651c9bbe524c644ce5d37b3f8056"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.gnss@2.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "02f8537c5e05618281e3341b0b1e77dbd40358eeda2b15bd21e97a158369af8c"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.health-V1-ndk.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "9cf6f39b63d0652cd4234242de768ef4a1cb4bce8c7dd9ba1f6d0fd23fc4ab8d"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.hqm@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "d587ea6b67287094e6d30a9b77a7726e00bc136a08d0e7a07edda6a0436797ad"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.hyper-V2-ndk.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "7d4defa44b1a7ca98910d4a6dd3dc19ddf2879d4cecea0237d18d2a9a9c15502"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.light-V1-ndk.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "a89251afabecdb7f95e2c0c74f0aaa39590a5ee35b1100fe746882d4411b5b33"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.miscpower@2.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "7e516b90e33cf712a3be4f2986ef3cf1d431cd2055c34385e0ede56b6c1f958b"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.nfc@2.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "ceb57f05ec0bd26c6e740902db580917458323a385615348e7be71bde90bf088"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.radio.bridge@2.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "0d4f54344841557064256c94c5d11e3d6435083a8d9ce62a60eab9d157aa7d2f"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.radio.bridge@2.1.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "c3b5c95b8de5d9098eb0650d77eb62aa72174d5ba5d58122e62223dc427d82c7"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.radio.channel@2.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "9e14fb0386de4330b826b53945c4cc684d3fddf6bf151ec06f71ddfa60924cc7"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.radio@2.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "b3e34e4fe6cc38101dccb321b273b3501bf7280aa879dabfe44ccebd6d70c998"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.radio@2.1.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "3899f1c79a686418a2e9dc58eab53d0b980a2d18147c69f304a1b36136e66944"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.radio@2.2.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "7beb172644383069b3331c6df4757ca0b7626fc9ff31746496bd7288633d66c6"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.security.drk@2.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "777c476bb6e1927398069bde3ffe7e7809c8d661c296e13d1639247b671cb11c"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.security.engmode@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "4660b175273beb5a751c28940386c7191aa6ef1f74c2ac42a97161fb16307267"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.security.hdcp.wifidisplay-V2-ndk.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "a75e9de6e0c882638ebd744c8b5993532eadbd19821dd8ca1020784a4184f4c7"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.security.skpm@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "52f5d6fbbf8c4641a3ce30b83c284437cd629b4be896ffc4084a139c2d2feb44"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.security.widevine.keyprov@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "4bf3dd0e12e2d785420fdb5d1ac69cf9263095f1bf4c638a6b96db4d1c1504ea"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.snap-V1-ndk.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "54c5af70735bbcaf23591ab2ef4de168a442a9e9e280c1bc1f5f52d73f163feb"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.sysinput@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "71d32882b085bc194837b6b0bfa45d2e509746b1c9df55d5a40aab5619533e5f"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.sysinput@1.1.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "3c1143babf36e1091cf7225ba3744a803edb5152c28813c06f2354ed2431338a"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.sysinput@1.2.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "179146e0203d1cf14fa47421b168132dde9e3c3322f5b3613951449d913c4137"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.sysinput@1.3.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "72e3a0324bf3f4b262ef0a38c0362cce13109ea66897226ca70f4c6b8c8ff68f"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.thermal@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "5519636576ff7afc257beafceb9f54a103422823246e0ec5372d7df68ee4cd06"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.vibrator-V5-ndk.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "b0b66e92471a251e62315c2c6309bec2e6715c03ade221388c302fd8e408dcc4"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.wifi.hostapd@3.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "4ec116413bb9423e43e3c679d87b978411a69d242f17cae0708bd91a7c64bc62"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.wifi.supplicant@3.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "d92857bfcd5a95b944335d7925e2cd1a81033814cd7b34fcc3e6f8877b1bada2"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.wifi.supplicant@3.1.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "69480710d9fa598eb5de9c6468803e099e202fc845447827b8c55bee52357a72"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.wifi@2.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "4593c963f7b0d9469ae4c77c1d970da6f426ad56269fda64739407d59105271e"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.wifi@2.1.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "b3d25396f942bb684a9c0ccd99a26775efd8b46f05e15b1d11b8d5742f4c913b"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.wifi@2.2.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "8f8cc6ba8db21ad2ce3c7ce8fbb674b5c7883e7a07c13b1bce4de42d62a17903"
+    },
+    {
+      "path": "lib64/vendor.samsung.hardware.wifi@2.3.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "e71f1c5477cd915baf85066393b37fd9ea2b0f0736ec58c09d57d630843e4273"
+    },
+    {
+      "path": "lib64/vendor.samsung_slsi.hardware.epic@1.0.so",
+      "elf_class": 64,
+      "endian": "little",
+      "machine": 183,
+      "sha256": "fb3b34dbc65f0f8fe1fb91e3ce9b7bf277a1772a38e9ac9c2b7a88b7e10f0582"
+    }
+  ]
+}

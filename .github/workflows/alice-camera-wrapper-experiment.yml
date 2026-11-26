@@ -1,7 +1,7 @@
 name: ALICE Camera preview tag + 4G EROFS experiment
 on:
   push:
-    branches: ["work/**"]
+    branches: ["work/**", "!work/s8plus-newdat-unified-*"]
     paths:
       - "tools/native_camera/**"
       - "tools/build_samsung_preview_bridge.py"
