@@ -67,6 +67,28 @@ def run_readelf(path: Path, option: str) -> str:
     return cp.stdout
 
 
+def elf_abi(path: Path) -> tuple[int, int, int]:
+    """Read ELF class, byte order and e_machine, including for stripped blobs."""
+    with path.open("rb") as source:
+        header = source.read(20)
+    if (len(header) != 20 or header[:4] != b"\x7fELF"
+            or header[4] not in (1, 2) or header[5] not in (1, 2)):
+        raise ValueError(f"invalid ELF header: {path}")
+    order = "little" if header[5] == 1 else "big"
+    return header[4], header[5], int.from_bytes(header[18:20], order)
+
+
+def dependency_candidates(vendor: Path, names: list[str], abi: tuple[int, int, int]) -> list[str]:
+    result = []
+    for name in names:
+        try:
+            if elf_abi(vendor / name) == abi:
+                result.append(name)
+        except (OSError, ValueError):
+            continue
+    return result
+
+
 def elf_info(path: Path, needles: list[bytes]) -> dict:
     data = path.read_bytes()
     if data[:4] != b"\x7fELF":
@@ -98,7 +120,9 @@ def elf_info(path: Path, needles: list[bytes]) -> dict:
         "soname": sonames,
         "undefined_symbols": len(unresolved),
         "exported_symbols": len(exports),
-        "camera_hal_module_exported": "HAL_MODULE_INFO_SYM" in exports,
+        # Android hardware.h expands HAL_MODULE_INFO_SYM to the ELF name HMI.
+        "camera_hal_module_exported": bool({"HMI", "HAL_MODULE_INFO_SYM"} & set(exports)),
+        "camera_hal_module_symbol": next((s for s in ("HMI", "HAL_MODULE_INFO_SYM") if s in exports), None),
         "weak_symbol_candidates": [x for x in exports if "camera" in x.lower()][:40],
         "probe_strings": matches,
     }
@@ -126,12 +150,16 @@ def main() -> None:
                 probes[name] = elf_info(
                     p, CAMERA_NEEDLES if category == "camera" else RADIO_NEEDLES
                 )
+                matching = {so: dependency_candidates(VENDOR, catalog.get(so, []), elf_abi(p))
+                            for so in probes[name]["dt_needed"]}
                 probes[name]["resolved_vendor_library_candidates"] = {
-                    so: catalog[so] for so in probes[name]["dt_needed"] if so in catalog
-                }
+                    so: candidates for so, candidates in matching.items() if candidates}
                 probes[name]["unresolved_in_vendor_catalog"] = [
-                    so for so in probes[name]["dt_needed"] if so not in catalog
+                    so for so, candidates in matching.items() if not candidates
                 ]
+                probes[name]["wrong_abi_vendor_candidates"] = {
+                    so: catalog[so] for so, candidates in matching.items()
+                    if not candidates and so in catalog}
             except (OSError, subprocess.CalledProcessError, ValueError) as exc:
                 errors.append(f"{name}: {exc}")
 
@@ -142,12 +170,8 @@ def main() -> None:
     for name in primary:
         if name in probes and not probes[name]["camera_hal_module_exported"]:
             warnings.append(
-                f"{name} lacks exported HAL_MODULE_INFO_SYM; check stripped/dynamic symbols"
+                f"{name} lacks exported HMI (HAL_MODULE_INFO_SYM); check dynamic symbols"
             )
-    for name, data in probes.items():
-        if name.endswith("camera.universal8895.so"):
-            if "HAL_MODULE_INFO_SYM" not in data["probe_strings"]:
-                warnings.append(f"camera HAL signature absent from blob: {name}")
 
     radio_manifest = VENDOR / "etc/vintf/manifest/vendor.samsung.hardware.radio_manifest_2_33.xml"
     hids = []

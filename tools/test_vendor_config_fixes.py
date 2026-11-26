@@ -1,7 +1,12 @@
 #!/usr/bin/env python3
-"""Assertions for P1 vendor config changes. No device access or firmware flash."""
+"""Check camera init changes while preserving the immutable Test7 radio payload."""
+import fnmatch
+import hashlib
 import json
 from pathlib import Path
+import subprocess
+
+from compare_reference_port import PATTERNS
 
 root = Path(__file__).resolve().parents[1]
 manifest = json.loads((root / "metadata/vendor-image-manifest.json").read_text())
@@ -17,10 +22,29 @@ assert "property:ro.build.version.sdk=36" in rc
 assert "property:ro.build.fingerprint=" not in rc
 assert "mount none /vendor/etc/alice-test7/camera-feature.xml /system/cameradata/camera-feature.xml bind" in rc
 assert (root / "vendor/etc/alice-test7/camera-feature.xml").is_file()
-ril = (root / "vendor/etc/init/init.vendor.rilcommon.rc").read_text()
-assert "setprop ro.telephony.default_network" not in ril, "do not rewrite read-only default at post-fs-data"
-assert "setprop ro.telephony.default_network ${ro.vendor.radio.default_network}" not in ril
-props = (root / "vendor/build.prop").read_text()
-assert "ro.vendor.sec.radio.def_network=9\n" in props
-assert props.count("ro.telephony.default_network=9,9\n") == 1, "Android 16 DSDS requires per-phone default list"
-print("PASS: Test7 init mode, camera mount trigger, two-SIM default_network=9,9, no late ro override")
+baseline_commit = "d5748652ddf1eb4cdc18d2f51cbbde8f6fd16170"
+baseline = json.loads(subprocess.check_output(
+    ["git", "show", baseline_commit + ":metadata/vendor-image-manifest.json"],
+    cwd=root, text=True))
+original = {e["path"]: e for e in baseline["entries"]}
+patterns = PATTERNS["radio"] + ["build.prop", "lib*/android.hardware.radio*.so"]
+
+def radio_path(path):
+    return any(fnmatch.fnmatchcase(path, pattern) for pattern in patterns)
+
+expected_radio = {p for p in original if radio_path(p)}
+actual_radio = {p for p in entries if radio_path(p)}
+disk_radio = {p.relative_to(root / "vendor").as_posix()
+              for p in (root / "vendor").rglob("*")
+              if radio_path(p.relative_to(root / "vendor").as_posix())}
+assert expected_radio and expected_radio == actual_radio == disk_radio, "radio paths changed"
+for path in sorted(expected_radio):
+    assert entries[path] == original[path], "radio metadata changed: " + path
+    entry = original[path]
+    file = root / "vendor" / path
+    if entry["type"] == "file":
+        assert file.is_file() and not file.is_symlink(), path
+        assert hashlib.sha256(file.read_bytes()).hexdigest() == entry["sha256"], "radio bytes changed: " + path
+    elif entry["type"] == "symlink":
+        assert file.is_symlink() and file.readlink().as_posix() == entry["target"], path
+print(f"PASS: Test7 camera init and {len(expected_radio)} unchanged radio entries; Dual SIM deferred")

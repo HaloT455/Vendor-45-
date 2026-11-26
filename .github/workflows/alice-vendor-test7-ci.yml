@@ -51,9 +51,10 @@ jobs:
       - name: Probe Exynos8895 Camera HAL / RIL native ABI
         run: |
           python3 -m py_compile tools/probe_vendor_compat.py
+          python3 tools/test_vendor_elf_abi.py
           python3 tools/probe_vendor_compat.py --output out/compat.json
 
-      - name: Verify Test7 init and RIL configuration patch
+      - name: Verify camera init and unchanged Test7 radio (Dual SIM deferred)
         run: python3 tools/test_vendor_config_fixes.py
 
       - name: Regression-test reference port comparator
