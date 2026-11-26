@@ -1,8 +1,8 @@
-name: ALICE A16 Camera Metadata FastPath + Face Iris Audit (UNTESTED)
+name: ALICE A16 Camera First - Test7 Radio Preserved (UNTESTED)
 
 on:
   push:
-    branches: ["work/a16-camera-fast-metadata-face-iris-audit"]
+    branches: ["work/a16-camera-first-no-dualsim-20261126"]
     paths:
       - "tools/native_camera/**"
       - "tools/stage_hlong_camera_wrapper.py"
@@ -30,22 +30,17 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
 
-      - name: Guard original baseline and preserve two-SIM vendor config
+      - name: Guard original baseline and preserve Test7 radio config
         shell: bash
         run: |
           set -euo pipefail
-          test "$GITHUB_REF_NAME" = "work/a16-camera-fast-metadata-face-iris-audit"
+          test "$GITHUB_REF_NAME" = "work/a16-camera-first-no-dualsim-20261126"
           test "$(git rev-parse refs/remotes/origin/baseline/test7)" = "d5748652ddf1eb4cdc18d2f51cbbde8f6fd16170"
-          python3 tools/test_vendor_config_fixes.py
-          grep -qx 'ro.telephony.default_network=9,9' vendor/build.prop
-          ! grep -q 'setprop ro.telephony.default_network' vendor/etc/init/init.vendor.rilcommon.rc
-          # Keep vendor payload, Camera photo/video metadata configuration,
-          # and radio firmware byte-for-byte identical to Camera+Video6 baseline.
-          git diff --exit-code refs/remotes/origin/work/a16-camera-video6-metadata-fix HEAD -- vendor metadata
-          # No changes to camera native sources except cache fast path.
-          changed="$(git diff --name-only refs/remotes/origin/work/a16-camera-video6-metadata-fix HEAD -- tools/native_camera)"
-          test "$changed" = "tools/native_camera/alice_preview_bridge.c"
-          echo "PASS: vendor bytes unchanged; only preview bridge C fast-path differs"
+          git diff --exit-code refs/remotes/origin/baseline/test7 HEAD -- vendor/build.prop vendor/etc/init/init.vendor.rilcommon.rc
+          test "$(git diff --name-only refs/remotes/origin/baseline/test7 HEAD -- vendor)" = "vendor/etc/init/alice-camera-test7.rc"
+          grep -q 'property:ro.build.version.sdk=36' vendor/etc/init/alice-camera-test7.rc
+          grep -q 'vendor/etc/init 0 2000 0755' metadata/vendor_fs_config
+          echo "PASS: Test7 radio payload unchanged; camera init adjustment only"
 
       - name: Host ELF and EROFS build tools
         run: |
@@ -107,32 +102,30 @@ jobs:
           python3 - <<'PY'
           import json
           from pathlib import Path
-          props=Path("vendor/build.prop").read_text()
-          assert props.count("ro.telephony.default_network=9,9\n")==1
           m=json.loads(Path("metadata/vendor-image-manifest.json").read_text())
           assert len(m["entries"])==1433, len(m["entries"])
-          print("PASS: 1433 entries, 32/64 HAL preservation, DSDS default_network=9,9")
+          print("PASS: 1433 entries, 32/64 HAL preservation, Test7 radio preserved")
           PY
 
       - name: Validate EROFS including changed camera modules
         run: python3 tools/build_vendor.py --verify-only --allow-file-changes
 
-      - name: Build combined DSDS and Camera experimental vendor EROFS image
+      - name: Build camera-only experimental vendor EROFS image
         run: |
-          python3 tools/build_vendor.py --allow-file-changes --max-image-bytes 629145600 --output out/vendor-a16-fast-metadata-face-iris-audit-UNTESTED.img
+          python3 tools/build_vendor.py --allow-file-changes --max-image-bytes 629145600 --output out/vendor-a16-camera-first-no-dualsim-UNTESTED.img
 
       - name: Verify output report, EROFS magic and checksum
         shell: bash
         run: |
           set -euo pipefail
-          test -s out/vendor-a16-fast-metadata-face-iris-audit-UNTESTED.img
-          test "$(od -An -tx4 -j1024 -N4 out/vendor-a16-fast-metadata-face-iris-audit-UNTESTED.img | tr -d ' ')" = e0f5e1e2
-          sha256sum out/vendor-a16-fast-metadata-face-iris-audit-UNTESTED.img > out/CAMERA-FAST-METADATA-SHA256SUMS
+          test -s out/vendor-a16-camera-first-no-dualsim-UNTESTED.img
+          test "$(od -An -tx4 -j1024 -N4 out/vendor-a16-camera-first-no-dualsim-UNTESTED.img | tr -d ' ')" = e0f5e1e2
+          sha256sum out/vendor-a16-camera-first-no-dualsim-UNTESTED.img > out/CAMERA-FAST-METADATA-SHA256SUMS
           python3 - <<'PY'
           import hashlib,json
           from pathlib import Path
-          img=Path("out/vendor-a16-fast-metadata-face-iris-audit-UNTESTED.img")
-          report=json.loads(Path("out/vendor-a16-fast-metadata-face-iris-audit-UNTESTED.report.json").read_text())
+          img=Path("out/vendor-a16-camera-first-no-dualsim-UNTESTED.img")
+          report=json.loads(Path("out/vendor-a16-camera-first-no-dualsim-UNTESTED.report.json").read_text())
           assert report["verified"] and report["entries"]==1433
           assert report["rebuilt_image_sha256"]==hashlib.sha256(img.read_bytes()).hexdigest()
           print("Physical file size:",img.stat().st_size)
@@ -154,7 +147,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: ALICE-A16-CAMERA-FAST-METADATA-FACE-IRIS-AUDIT-UNTESTED-NO-FLASH
+          name: ALICE-A16-CAMERA-FIRST-NO-DUALSIM-UNTESTED-NO-FLASH
           retention-days: 7
           compression-level: 1
           if-no-files-found: warn
@@ -164,5 +157,5 @@ jobs:
             out/preview-bridge-stage.json
             out/stage_preview_bridge/build-report.json
             out/CAMERA-FAST-METADATA-SHA256SUMS
-            out/vendor-a16-fast-metadata-face-iris-audit-UNTESTED.img
-            out/vendor-a16-fast-metadata-face-iris-audit-UNTESTED.report.json
+            out/vendor-a16-camera-first-no-dualsim-UNTESTED.img
+            out/vendor-a16-camera-first-no-dualsim-UNTESTED.report.json
