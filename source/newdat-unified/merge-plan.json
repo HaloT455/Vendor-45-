@@ -1,0 +1,244 @@
+[
+  {
+    "action": "add_directory",
+    "path": "etc/alice-test7",
+    "donor_metadata": {
+      "nid": 781290,
+      "mode": 493,
+      "type": "directory",
+      "size": 57,
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1199145600,
+      "mtime_nsec": 0,
+      "nlink": 2,
+      "xattrs": {
+        "security.selinux": "dTpvYmplY3Rfcjp2ZW5kb3JfY29uZmlnc19maWxlOnMw"
+      },
+      "path": "etc/alice-test7"
+    }
+  },
+  {
+    "action": "add_directory",
+    "path": "usr",
+    "donor_metadata": {
+      "nid": 706,
+      "mode": 493,
+      "type": "directory",
+      "size": 48,
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1199145600,
+      "mtime_nsec": 0,
+      "nlink": 3,
+      "xattrs": {
+        "security.selinux": "dTpvYmplY3Rfcjp2ZW5kb3JfZmlsZTpzMA=="
+      },
+      "path": "usr"
+    }
+  },
+  {
+    "action": "add_directory",
+    "path": "usr/keylayout",
+    "donor_metadata": {
+      "nid": 11539319,
+      "mode": 493,
+      "type": "directory",
+      "size": 51,
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1199145600,
+      "mtime_nsec": 0,
+      "nlink": 2,
+      "xattrs": {
+        "security.selinux": "dTpvYmplY3Rfcjp2ZW5kb3JfY29uZmlnc19maWxlOnMw"
+      },
+      "path": "usr/keylayout"
+    }
+  },
+  {
+    "action": "add",
+    "path": "etc/alice-test7/camera-feature.xml",
+    "base": null,
+    "result": {
+      "nid": 14833668,
+      "mode": 420,
+      "type": "file",
+      "size": 25230,
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1199145600,
+      "mtime_nsec": 0,
+      "nlink": 1,
+      "xattrs": {
+        "security.selinux": "dTpvYmplY3Rfcjp2ZW5kb3JfY29uZmlnc19maWxlOnMw"
+      },
+      "path": "etc/alice-test7/camera-feature.xml",
+      "sha256": "741fb1719d681582eec07694fef1cab628630bb014fd1666367370c5e53056b1"
+    },
+    "payload_sha256": "741fb1719d681582eec07694fef1cab628630bb014fd1666367370c5e53056b1"
+  },
+  {
+    "action": "add",
+    "path": "etc/init/alice-camera-test7.rc",
+    "base": null,
+    "result": {
+      "nid": 14833669,
+      "mode": 420,
+      "type": "file",
+      "size": 584,
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1199145600,
+      "mtime_nsec": 0,
+      "nlink": 1,
+      "xattrs": {
+        "security.selinux": "dTpvYmplY3Rfcjp2ZW5kb3JfY29uZmlnc19maWxlOnMw"
+      },
+      "path": "etc/init/alice-camera-test7.rc",
+      "sha256": "7bcb7ef109d7f7d8193c82baa70bf21915ab6222077fade1cda147662436d11c"
+    },
+    "payload_sha256": "7bcb7ef109d7f7d8193c82baa70bf21915ab6222077fade1cda147662436d11c"
+  },
+  {
+    "action": "replace",
+    "path": "etc/init/lights-default-sec.rc",
+    "base": {
+      "nid": 1284337,
+      "mode": 420,
+      "type": "file",
+      "size": 146,
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1640995200,
+      "mtime_nsec": 0,
+      "nlink": 1,
+      "xattrs": {
+        "security.selinux": "dTpvYmplY3Rfcjp2ZW5kb3JfY29uZmlnc19maWxlOnMw"
+      },
+      "path": "etc/init/lights-default-sec.rc",
+      "sha256": "e83fb7a55d9d5938c90d35ee8b67e3d4a518df1a4fd7ded49cd58ae43532ae0b"
+    },
+    "result": {
+      "nid": 1284337,
+      "mode": 420,
+      "type": "file",
+      "size": 779,
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1640995200,
+      "mtime_nsec": 0,
+      "nlink": 1,
+      "xattrs": {
+        "security.selinux": "dTpvYmplY3Rfcjp2ZW5kb3JfY29uZmlnc19maWxlOnMw"
+      },
+      "path": "etc/init/lights-default-sec.rc",
+      "sha256": "de34cf16c1ff84f4c2e1759b4c4ef378be3524f833b9d585013855781043b6f4"
+    },
+    "payload_sha256": "de34cf16c1ff84f4c2e1759b4c4ef378be3524f833b9d585013855781043b6f4"
+  },
+  {
+    "action": "add",
+    "path": "usr/keylayout/gpio_keys.kl",
+    "base": null,
+    "result": {
+      "nid": 14833670,
+      "mode": 420,
+      "type": "file",
+      "size": 154,
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1199145600,
+      "mtime_nsec": 0,
+      "nlink": 1,
+      "xattrs": {
+        "security.selinux": "dTpvYmplY3Rfcjp2ZW5kb3JfY29uZmlnc19maWxlOnMw"
+      },
+      "path": "usr/keylayout/gpio_keys.kl",
+      "sha256": "bbd5680e10b82b8110232d95b2bd3aa732183f8173106c62b9e9ae689a8be8cb"
+    },
+    "payload_sha256": "bbd5680e10b82b8110232d95b2bd3aa732183f8173106c62b9e9ae689a8be8cb"
+  },
+  {
+    "action": "match_ego_zram_fstab",
+    "path": "etc/fstab.samsungexynos8895",
+    "base": {
+      "nid": 975360,
+      "mode": 420,
+      "type": "file",
+      "size": 2408,
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1640995200,
+      "mtime_nsec": 0,
+      "nlink": 1,
+      "xattrs": {
+        "security.selinux": "dTpvYmplY3Rfcjp2ZW5kb3JfY29uZmlnc19maWxlOnMw"
+      },
+      "path": "etc/fstab.samsungexynos8895",
+      "sha256": "6b836841d083a9966a8d4ed339182ae0eb90aa242a0580e6d5f8568b44b977e9"
+    },
+    "result": {
+      "nid": 975360,
+      "mode": 420,
+      "type": "file",
+      "size": 2408,
+      "uid": 0,
+      "gid": 0,
+      "mtime": 1640995200,
+      "mtime_nsec": 0,
+      "nlink": 1,
+      "xattrs": {
+        "security.selinux": "dTpvYmplY3Rfcjp2ZW5kb3JfY29uZmlnc19maWxlOnMw"
+      },
+      "path": "etc/fstab.samsungexynos8895",
+      "sha256": "278a5c398a83432eaa99f50a7c2934363221e5a4cf148f6f0ba87bea25d17d35"
+    }
+  },
+  {
+    "action": "directory_mode",
+    "path": "etc/init",
+    "base": {
+      "nid": 975488,
+      "mode": 0,
+      "type": "directory",
+      "size": 2776,
+      "uid": 0,
+      "gid": 2000,
+      "mtime": 1640995200,
+      "mtime_nsec": 0,
+      "nlink": 2,
+      "xattrs": {
+        "security.selinux": "dTpvYmplY3Rfcjp2ZW5kb3JfY29uZmlnc19maWxlOnMw"
+      },
+      "path": "etc/init"
+    },
+    "result": {
+      "nid": 975488,
+      "mode": 493,
+      "type": "directory",
+      "size": 2776,
+      "uid": 0,
+      "gid": 2000,
+      "mtime": 1640995200,
+      "mtime_nsec": 0,
+      "nlink": 2,
+      "xattrs": {
+        "security.selinux": "dTpvYmplY3Rfcjp2ZW5kb3JfY29uZmlnc19maWxlOnMw"
+      },
+      "path": "etc/init"
+    }
+  },
+  {
+    "action": "directory_topology",
+    "path": ".",
+    "old_nlink": 15,
+    "new_nlink": 16
+  },
+  {
+    "action": "directory_topology",
+    "path": "etc",
+    "old_nlink": 22,
+    "new_nlink": 23
+  }
+]

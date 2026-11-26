@@ -14,8 +14,8 @@ from inventory_erofs import inventory, readable_tree, sha256
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def verify_source(manifest, allow_changes=False):
-    root = ROOT / 'vendor'
+def verify_source(manifest, allow_changes=False, root=None):
+    root = ROOT / 'vendor' if root is None else Path(root)
     readable_tree(root)
     expected = {e['path']: e for e in manifest['entries']}
     actual = {'.'}
@@ -38,11 +38,12 @@ def verify_source(manifest, allow_changes=False):
     return changed
 
 
-def tar_source(manifest, output):
+def tar_source(manifest, output, root=None):
+    root = ROOT / 'vendor' if root is None else Path(root)
     hardlinks = {}
     with tarfile.open(output, 'w', format=tarfile.PAX_FORMAT) as tar:
         for e in manifest['entries']:
-            p = ROOT / 'vendor' / e['path']
+            p = root / e['path']
             info = tarfile.TarInfo(e['path'])
             info.mode, info.uid, info.gid = e['mode'], e['uid'], e['gid']
             info.mtime = e['mtime']
@@ -71,11 +72,14 @@ def main():
     p.add_argument('--output', type=Path, default=ROOT/'out/vendor.img')
     p.add_argument('--verify-only', action='store_true')
     p.add_argument('--allow-file-changes', action='store_true')
+    p.add_argument('--manifest', type=Path, default=ROOT/'metadata/vendor-image-manifest.json')
+    p.add_argument('--source-tree', type=Path, default=ROOT/'vendor')
     p.add_argument('--max-image-bytes', type=int, default=None,
                    help='Research experiment only: never use as evidence of device partition size')
     a = p.parse_args()
-    manifest = json.loads((ROOT/'metadata/vendor-image-manifest.json').read_text())
-    changed = verify_source(manifest, a.allow_file_changes)
+    manifest = json.loads(a.manifest.read_text())
+    source_tree = a.source_tree.resolve()
+    changed = verify_source(manifest, a.allow_file_changes, source_tree)
     if a.verify_only:
         print(json.dumps({'verified':True, 'entries':len(manifest['entries']), 'changed_files':changed}))
         return
@@ -91,10 +95,11 @@ def main():
     with tempfile.TemporaryDirectory(prefix='vendor-build-', dir=output.parent) as temp:
         temp = Path(temp)
         archive = temp/'vendor.tar'
-        tar_source(manifest, archive)
+        tar_source(manifest, archive, source_tree)
+        xattr_filter = 'xattr-name-filter' if s['feature_compat'] & 4 else '^xattr-name-filter'
         command = [str(tools/'mkfs.erofs'), '--tar=f', '-zlz4hc,level=12',
                    '-b'+str(s['block_size']), '-C4096',
-                   '-E', '^xattr-name-filter,^ztailpacking,^fragments',
+                   '-E', xattr_filter+',^ztailpacking,^fragments',
                    '-T'+str(s['build_time']), '--mkfs-time', '-U'+s['uuid'],
                    '--workers=4', '--quiet', str(output), str(archive)]
         subprocess.run(command, check=True)
@@ -113,7 +118,7 @@ def main():
             for key in keys:
                 assert e[key] == n[key], f'Metadata differs: {rel} {key}'
             if e['type'] == 'file':
-                assert n['sha256'] == sha256(ROOT/'vendor'/rel), f'Data differs: {rel}'
+                assert n['sha256'] == sha256(source_tree/rel), f'Data differs: {rel}'
         for key in ['block_size','build_time','build_time_nsec','feature_compat','feature_incompat','uuid']:
             assert s[key] == rebuilt['superblock'][key], f'Superblock differs: {key}'
         image_limit = a.max_image_bytes if a.max_image_bytes is not None else manifest['source_image_bytes']

@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "archive_sha256": "1ba5906f778c80ecc2767cca6df50bca36bdf1982f32a1979eec3870531ff22c",
+  "image_sha256": "c09f62145c47926a423114a525ae695e10a127f4e8015f697082abd969729873",
+  "image_bytes": 39102464,
+  "parts": [
+    {
+      "name": "boot.part-0000",
+      "sha256": "2884086af74aa061c18c4cd7798665879d852aa22ca23cd711b01f107417a2d7"
+    },
+    {
+      "name": "boot.part-0001",
+      "sha256": "7ac16c0d50ad74bdcd4502adaa00e885b1bd88e2e54c1457e4b1786901d2f492"
+    },
+    {
+      "name": "boot.part-0002",
+      "sha256": "4da79a95e07e09e26363ea05e3ab9da4ecd94416a8dc98da0929e5514b7431ee"
+    },
+    {
+      "name": "boot.part-0003",
+      "sha256": "a155f0e23e7432e402c8e19affccbda988c477b2166bc3f890500d476baaaa26"
+    },
+    {
+      "name": "boot.part-0004",
+      "sha256": "721e341ad018587b75b334e496656416fb495dacfc4ae080ae4f8972baac8713"
+    },
+    {
+      "name": "boot.part-0005",
+      "sha256": "0bcf13e547ff85b99eb7ee098831a6793d66af6dc194dc111d27fbec933b14a2"
+    },
+    {
+      "name": "boot.part-0006",
+      "sha256": "14d693cbc12f1c49d6d99bb2bdd4e3d84a889055ce482fbc5994a99e5bff5573"
+    },
+    {
+      "name": "boot.part-0007",
+      "sha256": "16b19056c3be1246f22a90c7c1b3a92338a0aaf2c38637973f8a0dadba65dfd9"
+    },
+    {
+      "name": "boot.part-0008",
+      "sha256": "e7faba8197744a4058dd421fb333d103e2a0520a0eb8144d2d2e348c3790452d"
+    },
+    {
+      "name": "boot.part-0009",
+      "sha256": "fca2ebd9adf1c4555a9596b7ace1119b5bd5a0d269167b49c0f99c63e365cc1b"
+    },
+    {
+      "name": "boot.part-0010",
+      "sha256": "8fced505d9f13002213f40e393c0feb329d063749aef2c7c3646a5cb575a8cc0"
+    },
+    {
+      "name": "boot.part-0011",
+      "sha256": "19bbc2fb511e691fee95ec9566851a7705cab3daca6643dd1ee1efbac1547d0e"
+    },
+    {
+      "name": "boot.part-0012",
+      "sha256": "949d5504c73d9783799eb9b0987520094c39065735ec5ba8a52198747ee96b3f"
+    },
+    {
+      "name": "boot.part-0013",
+      "sha256": "679a0ea94f9f3b60adc20e33807870a47924214162e216663dfd0fbb4e7fc44c"
+    },
+    {
+      "name": "boot.part-0014",
+      "sha256": "eb114f14947e519c19a3137f6bc2df9e02e94b85b21d2923c6e962d7f5d663b2"
+    },
+    {
+      "name": "boot.part-0015",
+      "sha256": "d3a79450b7f7a8a4ae346509843c92f500af9e05a3aa0826151607357cf0e5fc"
+    },
+    {
+      "name": "boot.part-0016",
+      "sha256": "1b86dc08ba7ed3bd3a62cd09edbbd86614365368693d4778a1384fb8d844eb37"
+    },
+    {
+      "name": "boot.part-0017",
+      "sha256": "99397b900e2e30cf1cda509150bd09ffcaf54f1d8b97896d3a20437d418adf29"
+    },
+    {
+      "name": "boot.part-0018",
+      "sha256": "71604e25f70be344ddec8d9b64f6979f1249ed65c90a8fbd52cab3fdacf3071c"
+    },
+    {
+      "name": "boot.part-0019",
+      "sha256": "bd91c17d285a4dee5547892e19fc0a3c313f5ef3249ee116c6c81af0525adab5"
+    },
+    {
+      "name": "boot.part-0020",
+      "sha256": "01d5a23d9ef1d8cd5b83aa74b20af229bc48e7c06822d8e7d9a4a96543a452f8"
+    },
+    {
+      "name": "boot.part-0021",
+      "sha256": "62d2103d815eb56b84ad00c5ba7b68e363a7e249b3432e69ca86f432d3290788"
+    },
+    {
+      "name": "boot.part-0022",
+      "sha256": "e235e9a9545c05beb5cf5b12c60b4d4101f97bf1cfe0f3ba21ab016519a2813c"
+    },
+    {
+      "name": "boot.part-0023",
+      "sha256": "26b3f940d98e78b2ac9b34d004c6685aac64acb6791b58479f4163281046dff4"
+    },
+    {
+      "name": "boot.part-0024",
+      "sha256": "9f9d8a84a88b1622810aaadf7d32af7ad04913d49a775212331e517ccb095b71"
+    },
+    {
+      "name": "boot.part-0025",
+      "sha256": "bb28c0ee34d2f7b09d77c110dbe188e4e553fe70b3bd0f5e98d7f4a914b589c7"
+    },
+    {
+      "name": "boot.part-0026",
+      "sha256": "d1dc9206c53cc2d877a0e904f4728b238384b3f9c08266493f6aea5e97f43862"
+    },
+    {
+      "name": "boot.part-0027",
+      "sha256": "b58b0d2f4a3869ca13ee6f5a7b25919dc69d97e22d43607149c9be6b62a6cf4a"
+    }
+  ]
+}
