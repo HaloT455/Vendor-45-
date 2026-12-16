@@ -1,0 +1,27 @@
+{
+  "model": "SM-G975F",
+  "device": "beyond2",
+  "codename": "beyond2lte",
+  "soc": "Exynos 9820",
+  "vendor_sdk": 31,
+  "vndk": 31,
+  "firmware": "G975FXXSGHWC1",
+  "fingerprint": "samsung/beyond2ltexx/beyond2:12/SP1A.210812.016/G975FXXSGHWC1:user/release-keys",
+  "tar_bytes": 1144602112,
+  "tar_sha256": "ae73cec04470a755c6cb4fb0861ad6b84424bc362aa09de0fc6377e8a39c1ef6",
+  "archive_integrity_verified": false,
+  "entries": {
+    "file": 1538,
+    "symlink": 188,
+    "dir": 94
+  },
+  "selinux_labels": 1820,
+  "critical_file_sha256": {
+    "build.prop": "c9695e82088d160c475f9239e90bc4b5e982a070ce7051b608b131053e11b132",
+    "etc/fstab.exynos9820": "f337ea7ab8f7b6cafeb0ae314918c526eebb20ebe11ee96ea3de9685c15c7cda",
+    "etc/fstab.ramplus": "1780f74991868c72d0c93bd42580e1364c8c5ea6f474430cd1885bfb4928b7f2"
+  },
+  "vendor_fstab": "ext4",
+  "zram_bytes": 2147483648,
+  "zram_streams": 4
+}
