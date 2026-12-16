@@ -1,0 +1,23 @@
+name: ALice R2 ZRAM contract
+on:
+  push:
+    branches: [work/a17-ui9-r2-paired-20261216]
+    paths:
+      - 'tools/a17_r2_sync_zram.py'
+      - '.github/workflows/alice-a17-r2-zram-contract.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  zram:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check Python and ZRAM normalization
+        run: |
+          python3 -m py_compile tools/a17_r2_sync_zram.py
+          python3 tools/a17_r2_sync_zram.py --self-test
+      - name: Report scope
+        run: echo "Source-only regression test. No firmware built, no runtime swap validation."
