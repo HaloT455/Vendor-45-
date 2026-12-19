@@ -1,0 +1,58 @@
+name: ALICE R41 actual-image audit (private)
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspect:
+    if: github.event.repository.private == true && (github.event_name == 'workflow_dispatch' || github.event.release.tag_name == 'r41-original')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - name: Checkout pinned ALICE audit code only
+        uses: actions/checkout@v4
+        with:
+          repository: HaloT455/Vendor-45-
+          ref: b7ea0e549885ca5ea54d33da88f4b6300b22feb2
+          path: alice-src
+          sparse-checkout: |
+            tools/alice_r41_verify_pair.py
+            tools/alice_r41_unpack_audit.py
+            tools/setup_erofs.py
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Install checked EROFS and ELF tools
+        run: |
+          set -euo pipefail
+          sudo apt-get update
+          sudo apt-get install -y binutils llvm dpkg-dev
+          python3 alice-src/tools/setup_erofs.py
+      - name: Test input and archive contracts
+        run: |
+          set -euo pipefail
+          python3 alice-src/tools/alice_r41_verify_pair.py --selftest
+          python3 alice-src/tools/alice_r41_unpack_audit.py --selftest
+      - name: Download original archive from this PRIVATE repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release download r41-original --repo "$GITHUB_REPOSITORY" --pattern ALICE-R41-ORIGINAL.zip --dir "$RUNNER_TEMP/r41-input"
+      - name: Verify actual bytes and extract EROFS
+        run: |
+          set -euo pipefail
+          tools="$PWD/alice-src/.tools/erofs/usr/bin"
+          python3 alice-src/tools/alice_r41_unpack_audit.py \
+             --zip "$RUNNER_TEMP/r41-input/ALICE-R41-ORIGINAL.zip" \
+             --fsck "$tools/fsck.erofs" --dump "$tools/dump.erofs" \
+             --objdump "$(command -v llvm-objdump)" --output r41-report
+      - name: Retain evidence only (not images)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ALICE-R41-REAL-IMAGE-AUDIT
+          path: r41-report/
+          if-no-files-found: ignore
+          retention-days: 7
