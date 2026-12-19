@@ -4,6 +4,7 @@ on:
     branches: [work/alice-v8-r41-known-good]
     paths:
       - tools/alice_r41_verify_pair.py
+      - tools/alice_r41_unpack_audit.py
       - docs/alice-r41-input-manifest.json
       - .github/workflows/alice-r41-input-guard.yml
   workflow_dispatch:
@@ -20,10 +21,13 @@ jobs:
           persist-credentials: false
           sparse-checkout: |
             tools/alice_r41_verify_pair.py
+            tools/alice_r41_unpack_audit.py
             docs/alice-r41-input-manifest.json
           sparse-checkout-cone-mode: false
       - name: Run regression tests
-        run: python3 tools/alice_r41_verify_pair.py --selftest
+        run: |
+          python3 tools/alice_r41_verify_pair.py --selftest
+          python3 tools/alice_r41_unpack_audit.py --selftest
       - name: Check manifest against pinned verifier
         run: |
           python3 - <<'PY'
