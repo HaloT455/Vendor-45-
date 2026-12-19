@@ -1,0 +1,44 @@
+name: R41 exact-input guard (no flash images)
+on:
+  push:
+    branches: [work/alice-v8-r41-known-good]
+    paths:
+      - tools/alice_r41_verify_pair.py
+      - docs/alice-r41-input-manifest.json
+      - .github/workflows/alice-r41-input-guard.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+jobs:
+  verify-guard:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            tools/alice_r41_verify_pair.py
+            docs/alice-r41-input-manifest.json
+          sparse-checkout-cone-mode: false
+      - name: Run regression tests
+        run: python3 tools/alice_r41_verify_pair.py --selftest
+      - name: Check manifest against pinned verifier
+        run: |
+          python3 - <<'PY'
+          import json, runpy
+          from pathlib import Path
+          guard = runpy.run_path("tools/alice_r41_verify_pair.py")
+          manifest = json.loads(Path("docs/alice-r41-input-manifest.json").read_text())
+          for role, key in (("boot", "BOOT"), ("vendor", "VENDOR")):
+              for field in ("filename", "bytes", "sha256"):
+                  if manifest[role][field] != guard[key][field]:
+                      raise SystemExit(f"R41 manifest mismatch: {role}.{field}")
+          if manifest["status"] != "observed-inputs-not-reconstructed":
+              raise SystemExit("R41 evidence status changed without a reviewed guard update")
+          PY
+      - name: Explicitly withhold flash artifacts
+        run: |
+          echo "### R41 guard tested — NO images built" >> "$GITHUB_STEP_SUMMARY"
+          echo "Real images are unavailable to this runner. No Test7/R40 fallback. Camera repair, hardware stability and source equivalence remain unverified." >> "$GITHUB_STEP_SUMMARY"
