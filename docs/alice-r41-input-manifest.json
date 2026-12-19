@@ -1,0 +1,19 @@
+{
+  "status": "observed-inputs-not-reconstructed",
+  "boot": {
+    "filename": "bootold.img",
+    "bytes": 39067648,
+    "sha256": "e4231a9e5e76a05477ef9b316a2d2086f366b2b81fb06bd6d97383dff477303f",
+    "kernel_bytes": 38132072,
+    "ramdisk_bytes": 700389,
+    "page_size": 2048,
+    "cmdline": "androidboot.hardware=samsungexynos8895 cpufreq_energy_aware.auto_oc=0 cpufreq_energy_aware.allow_oc=0"
+  },
+  "vendor": {
+    "filename": "vendor.img",
+    "bytes": 288538624,
+    "sha256": "f7a116f5e20133edcffa2d07cc261de6fecac906c577100f7e9dc5292c63ff31",
+    "format": "EROFS"
+  },
+  "warning": "Vendor differs from previously recorded 474431488-byte baseline. Confirm provenance before flash. Source equivalence not established."
+}
