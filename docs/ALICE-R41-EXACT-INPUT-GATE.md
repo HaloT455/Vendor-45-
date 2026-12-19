@@ -7,10 +7,10 @@ as if it were the user's running Android 17/One UI 9 vendor.
 ## Input identity
 
 `docs/alice-r41-input-manifest.json` records the most recently inspected
-pair. The current recorded vendor is **288538624 bytes**, hash
-`f7a116f5e20133edcffa2d07cc261de6fecac906c577100f7e9dc5292c63ff31`.
-An earlier vendor was 474431488 bytes with hash
+pair. The current recorded vendor is **474431488 bytes**, hash
 `82000109ffc275bea1ee1479b086948c3cd4e1b32bf8831e352772d50df38cee`.
+An earlier vendor was 288538624 bytes with hash
+`f7a116f5e20133edcffa2d07cc261de6fecac906c577100f7e9dc5292c63ff31`.
 They are not interchangeable. The owner must confirm which is the
 physically boot-tested vendor. The image bytes are not in either repo.
 Do not commit or publicly distribute the proprietary raw vendor image.
