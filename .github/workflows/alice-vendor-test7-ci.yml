@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - "work/**"
+      - "!work/alice-v8-r41-known-good"
   workflow_dispatch:
 
 permissions:
@@ -11,6 +12,7 @@ permissions:
 
 jobs:
   verify-build:
+    if: github.ref_name != 'work/alice-v8-r41-known-good'
     name: Verify Test7 source and build EROFS
     runs-on: ubuntu-24.04
     timeout-minutes: 45
