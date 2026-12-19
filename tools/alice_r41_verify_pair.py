@@ -9,8 +9,8 @@ import unittest
 from pathlib import Path
 
 BOOT = dict(filename='bootold.img', bytes=39067648, sha256='e4231a9e5e76a05477ef9b316a2d2086f366b2b81fb06bd6d97383dff477303f')
-VENDOR = dict(filename='vendor.img', bytes=288538624, sha256='f7a116f5e20133edcffa2d07cc261de6fecac906c577100f7e9dc5292c63ff31')
-OLDER_VENDOR = '82000109ffc275bea1ee1479b086948c3cd4e1b32bf8831e352772d50df38cee'
+VENDOR = dict(filename='vendor.img', bytes=474431488, sha256='82000109ffc275bea1ee1479b086948c3cd4e1b32bf8831e352772d50df38cee')
+OLDER_VENDOR = 'f7a116f5e20133edcffa2d07cc261de6fecac906c577100f7e9dc5292c63ff31'
 
 
 def digest(path):
