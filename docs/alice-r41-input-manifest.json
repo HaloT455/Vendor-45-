@@ -11,9 +11,9 @@
   },
   "vendor": {
     "filename": "vendor.img",
-    "bytes": 288538624,
-    "sha256": "f7a116f5e20133edcffa2d07cc261de6fecac906c577100f7e9dc5292c63ff31",
+    "bytes": 474431488,
+    "sha256": "82000109ffc275bea1ee1479b086948c3cd4e1b32bf8831e352772d50df38cee",
     "format": "EROFS"
   },
-  "warning": "Vendor differs from previously recorded 474431488-byte baseline. Confirm provenance before flash. Source equivalence not established."
+  "warning": "Reuploaded original pair directly hashed; source equivalence not established."
 }
