@@ -25,6 +25,7 @@ KEYS = (
     "CONFIG_PSI", "CONFIG_PSI_DEFAULT_DISABLED", "CONFIG_MEMCG",
     "CONFIG_MEMCG_SWAP", "CONFIG_MEMCG_SWAP_ENABLED", "CONFIG_ZRAM",
     "CONFIG_ZRAM_DEF_COMP_LZ4KD", "CONFIG_CRYPTO_LZ4KD",
+    "CONFIG_RBIN", "CONFIG_ION_RBIN_HEAP",
     "CONFIG_LRU_GEN", "CONFIG_LRU_GEN_ENABLED", "CONFIG_ANDROID_LOW_MEMORY_KILLER",
     "CONFIG_ANDROID_SIMPLE_LMK", "CONFIG_CPU_FREQ_GOV_ENERGYAWARE",
     "CONFIG_CPU_FREQ_DEFAULT_GOV_ENERGYAWARE", "CONFIG_SECURITY_SELINUX",
@@ -133,7 +134,7 @@ def vendor_report(root):
         if p.is_file() and not p.is_symlink():
             for n, line in enumerate(p.read_text(errors="replace").splitlines(), 1):
                 if not line.lstrip().startswith("#") and re.search(
-                    r"zram|swappiness|/proc/pressure|/proc/sys/vm|lmkd|swap_free|thrashing", line, re.I):
+                    r"zram|swappiness|/proc/pressure|/proc/sys/vm|lmkd|swap_free|thrashing|mem_boost_mode|am_app_launch|rbin", line, re.I):
                     mem_init.append({"file": str(p.relative_to(root)), "line": n, "text": line.strip()})
     modules = []
     for p in sorted(root.rglob("*.ko*")):
@@ -145,12 +146,13 @@ def vendor_report(root):
             if m:
                 tag = m[1].decode("ascii", "replace")
         modules.append({"file": str(p.relative_to(root)), "vermagic": tag})
-    hyper = root / "etc/hyper/config_chipset.json"
     legacy = []
-    if hyper.is_file() and not hyper.is_symlink():
+    for hyper in sorted((root / "etc/hyper").glob("*.json")):
+        if not hyper.is_file() or hyper.is_symlink():
+            continue
         for n, line in enumerate(hyper.read_text(errors="replace").splitlines(), 1):
-            if re.search(r"/schedutil/|/cpu\.uclamp|/proc/sys/vm/|/sys/.*zram", line):
-                legacy.append({"line": n, "text": line.strip()})
+            if re.search(r"/schedutil/|/cpu\.uclamp|/proc/sys/vm/|/sys/.*zram|mem_boost_mode|am_app_launch", line):
+                legacy.append({"file": str(hyper.relative_to(root)), "line": n, "text": line.strip()})
     return {"camera_sha256": CAMERA_SHA, "properties": props,
             "memory_init": mem_init, "modules": modules, "legacy_hyper_paths": legacy}
 
