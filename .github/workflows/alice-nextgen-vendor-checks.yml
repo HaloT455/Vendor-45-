@@ -1,0 +1,25 @@
+name: ALICE NextGen vendor tooling checks
+on:
+  push:
+    branches: [work/alice-aware-nextgen]
+    paths:
+      - '.github/workflows/alice-nextgen-vendor-checks.yml'
+      - 'tools/alice_nextgen_pair_audit.py'
+      - 'tools/collect-nextgen.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools/alice_nextgen_pair_audit.py
+            tools/collect-nextgen.py
+          sparse-checkout-cone-mode: false
+      - run: python3 tools/alice_nextgen_pair_audit.py --selftest
+      - run: python3 tools/collect-nextgen.py --selftest
+      - run: echo 'Tool regression only. Private CI validates actual R42A bytes.'
